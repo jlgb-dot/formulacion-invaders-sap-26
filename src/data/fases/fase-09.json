@@ -1,0 +1,206 @@
+{
+  "id": 9,
+  "bloque": "organica",
+  "titulo": "Alquenos y alquinos",
+  "subtitulo": "Localizadores modernos: but-2-eno, no 2-buteno",
+  "mecanica": "organica",
+  "intro": "¡Norma de oro IUPAC 2005 en la PAU! El localizador del doble (-eno) o triple (-ino) enlace va PEGADO justo antes del sufijo: «but-2-eno», nunca «2-buteno». En empate de extremos entre doble y triple enlace, gana el doble (-eno).",
+  "gruposProtagonistas": [1, 14],
+  "pildoras": [
+    { "titulo": "Localizador pegado al sufijo", "texto": "IUPAC 2005 (PAU): «but-2-eno» y «pent-1-ino» ✔. «2-buteno» es norma antigua ❌." },
+    { "titulo": "Empate doble vs triple", "texto": "Si = y ≡ están a igual distancia de los extremos, el doble enlace (-eno) recibe el número más bajo." },
+    { "titulo": "Vocal «a» en polienos", "texto": "Con dos enlaces múltiples añade «a» a la raíz: buta-1,3-dieno, penta-1,4-diino." }
+  ],
+  "compuestos": [
+    {
+      "id": "f9-01", "tipo": "organico", "formula": "CH2=CH2",
+      "grupoPrincipal": "Alqueno (2 C)",
+      "nombres": { "iupac": "eteno", "tradicional": "etileno" },
+      "nombreObjetivo": "eteno",
+      "pasos": [
+        { "pregunta": "Sufijo de doble enlace C=C", "objetivo": "-eno", "opciones": ["-eno", "-ano", "-ino"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "eteno", "opciones": ["eteno", "etino", "etano"] }
+      ],
+      "pista": "2 carbonos con un doble enlace → eteno (también llamado etileno)."
+    },
+    {
+      "id": "f9-02", "tipo": "organico", "formula": "CH≡CH",
+      "grupoPrincipal": "Alquino (2 C)",
+      "nombres": { "iupac": "etino", "tradicional": "acetileno" },
+      "nombreObjetivo": "etino",
+      "pasos": [
+        { "pregunta": "Sufijo de triple enlace C≡C", "objetivo": "-ino", "opciones": ["-ino", "-eno", "-ano"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "etino", "opciones": ["etino", "eteno", "metino"] }
+      ],
+      "pista": "2 carbonos con triple enlace → etino (vulgar: acetileno)."
+    },
+    {
+      "id": "f9-03", "tipo": "organico", "formula": "CH2=CH-CH3",
+      "grupoPrincipal": "Alqueno (3 C)",
+      "nombres": { "iupac": "propeno" },
+      "nombreObjetivo": "propeno",
+      "pasos": [
+        { "pregunta": "¿Necesita localizador el propeno?", "objetivo": "No (solo puede ir en C1)", "opciones": ["No (solo puede ir en C1)", "Sí: prop-2-eno", "Sí: prop-3-eno"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "propeno", "opciones": ["propeno", "prop-2-eno", "propino"] }
+      ],
+      "pista": "En una cadena de 3 C, el doble enlace siempre empieza en un extremo → propeno."
+    },
+    {
+      "id": "f9-04", "tipo": "organico", "formula": "CH≡C-CH3",
+      "grupoPrincipal": "Alquino (3 C)",
+      "nombres": { "iupac": "propino" },
+      "nombreObjetivo": "propino",
+      "pasos": [
+        { "pregunta": "Enlace característico", "objetivo": "Triple enlace (-ino)", "opciones": ["Triple enlace (-ino)", "Doble enlace (-eno)", "Simple (-ano)"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "propino", "opciones": ["propino", "propeno", "prop-2-ino"] }
+      ],
+      "pista": "3 carbonos con triple enlace en el extremo → propino."
+    },
+    {
+      "id": "f9-05", "tipo": "organico", "formula": "CH2=CH-CH2-CH3",
+      "grupoPrincipal": "Alqueno (4 C)",
+      "nombres": { "iupac": "but-1-eno" },
+      "nombreObjetivo": "but-1-eno",
+      "pasos": [
+        { "pregunta": "Posición del localizador en IUPAC 2005", "objetivo": "but-1-eno (pegado al sufijo)", "opciones": ["but-1-eno (pegado al sufijo)", "1-buteno (delante)", "but-3-eno"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "but-1-eno", "opciones": ["but-1-eno", "1-buteno", "but-2-eno"], "trampa": "1-buteno" }
+      ],
+      "nota": "En la PAU se exige la grafía moderna «but-1-eno».",
+      "pista": "4 C, doble enlace entre C1 y C2 → but-1-eno."
+    },
+    {
+      "id": "f9-06", "tipo": "organico", "formula": "CH3-CH=CH-CH3",
+      "grupoPrincipal": "Alqueno (4 C)",
+      "nombres": { "iupac": "but-2-eno" },
+      "nombreObjetivo": "but-2-eno",
+      "pasos": [
+        { "pregunta": "¿Cuál cumple IUPAC 2005?", "objetivo": "but-2-eno", "opciones": ["but-2-eno", "2-buteno", "but-3-eno"], "trampa": "2-buteno" },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "but-2-eno", "opciones": ["but-2-eno", "2-buteno", "but-1-eno"], "trampa": "2-buteno" }
+      ],
+      "pista": "El doble enlace está entre C2 y C3 → el número va pegado al sufijo: but-2-eno."
+    },
+    {
+      "id": "f9-07", "tipo": "organico", "formula": "CH3-C≡C-CH3",
+      "grupoPrincipal": "Alquino (4 C)",
+      "nombres": { "iupac": "but-2-ino" },
+      "nombreObjetivo": "but-2-ino",
+      "pasos": [
+        { "pregunta": "Carbono donde empieza el triple enlace", "objetivo": "C2 → -2-ino", "opciones": ["C2 → -2-ino", "C1 → -1-ino", "C3 → -3-ino"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "but-2-ino", "opciones": ["but-2-ino", "2-butino", "but-2-eno"], "trampa": "2-butino" }
+      ],
+      "pista": "4 C con triple enlace central entre C2 y C3 → but-2-ino."
+    },
+    {
+      "id": "f9-08", "tipo": "organico", "formula": "CH2=CH-CH=CH2",
+      "grupoPrincipal": "Dieno conjugado",
+      "nombres": { "iupac": "buta-1,3-dieno" },
+      "nombreObjetivo": "buta-1,3-dieno",
+      "pasos": [
+        { "pregunta": "Prefijo + sufijo para 2 dobles enlaces", "objetivo": "buta- + -1,3-dieno", "opciones": ["buta- + -1,3-dieno", "but- + -1,3-eno", "1,3-butadieno"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "buta-1,3-dieno", "opciones": ["buta-1,3-dieno", "1,3-butadieno", "buta-1,2-dieno"], "trampa": "1,3-butadieno" }
+      ],
+      "pista": "Dos dobles enlaces en C1 y C3 → se intercala «a»: buta-1,3-dieno."
+    },
+    {
+      "id": "f9-09", "tipo": "organico", "formula": "CH≡C-CH2-CH2-CH3",
+      "grupoPrincipal": "Alquino (5 C)",
+      "nombres": { "iupac": "pent-1-ino" },
+      "nombreObjetivo": "pent-1-ino",
+      "pasos": [
+        { "pregunta": "Numeración correcta del pentino", "objetivo": "C1 (desde izquierda)", "opciones": ["C1 (desde izquierda)", "C4 (desde derecha)", "C2"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "pent-1-ino", "opciones": ["pent-1-ino", "1-pentino", "pent-4-ino"], "trampa": "1-pentino" }
+      ],
+      "pista": "5 C con triple enlace en C1 → pent-1-ino (no «1-pentino»)."
+    },
+    {
+      "id": "f9-10", "tipo": "organico", "formula": "CH3-CH=CH-CH2-CH3",
+      "grupoPrincipal": "Alqueno (5 C)",
+      "nombres": { "iupac": "pent-2-eno" },
+      "nombreObjetivo": "pent-2-eno",
+      "pasos": [
+        { "pregunta": "Localizador mínimo para C=C", "objetivo": "C2 (no C3)", "opciones": ["C2 (no C3)", "C3", "C1"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "pent-2-eno", "opciones": ["pent-2-eno", "pent-3-eno", "2-penteno"], "trampa": "2-penteno" }
+      ],
+      "pista": "Numerando desde la izquierda, el doble enlace empieza en C2 → pent-2-eno."
+    },
+    {
+      "id": "f9-11", "tipo": "organico", "formula": "CH2=C(CH3)-CH2-CH3",
+      "grupoPrincipal": "Alqueno ramificado",
+      "nombres": { "iupac": "2-metilbut-1-eno" },
+      "nombreObjetivo": "2-metilbut-1-eno",
+      "pasos": [
+        { "pregunta": "¿Quién tiene prioridad al numerar?", "objetivo": "El doble enlace (C1)", "opciones": ["El doble enlace (C1)", "El radical metil", "La cadena de 5 C"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "2-metilbut-1-eno", "opciones": ["2-metilbut-1-eno", "3-metilbut-3-eno", "2-etilpropeno"] }
+      ],
+      "pista": "La cadena principal debe contener al doble enlace (4 C) y darle el C1 → 2-metilbut-1-eno."
+    },
+    {
+      "id": "f9-12", "tipo": "organico", "formula": "CH3-CH(CH3)-C≡CH",
+      "grupoPrincipal": "Alquino ramificado",
+      "nombres": { "iupac": "3-metilbut-1-ino" },
+      "nombreObjetivo": "3-metilbut-1-ino",
+      "pasos": [
+        { "pregunta": "Extremo que inicia la numeración", "objetivo": "Derecha (triple enlace en C1)", "opciones": ["Derecha (triple enlace en C1)", "Izquierda (metil en C2)", "Cualquiera"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "3-metilbut-1-ino", "opciones": ["3-metilbut-1-ino", "2-metilbut-3-ino", "3-metil-1-butino"], "trampa": "2-metilbut-3-ino" }
+      ],
+      "pista": "La insaturación manda sobre los radicales: triple en C1, metil en C3 → 3-metilbut-1-ino."
+    },
+    {
+      "id": "f9-13", "tipo": "organico", "formula": "CH2=CH-CH=CH-CH2-CH3",
+      "grupoPrincipal": "Dieno (6 C)",
+      "nombres": { "iupac": "hexa-1,3-dieno" },
+      "nombreObjetivo": "hexa-1,3-dieno",
+      "pasos": [
+        { "pregunta": "Localizadores mínimos de los 2 dobles enlaces", "objetivo": "1 y 3 (desde izquierda)", "opciones": ["1 y 3 (desde izquierda)", "3 y 5 (desde derecha)", "2 y 4"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "hexa-1,3-dieno", "opciones": ["hexa-1,3-dieno", "hexa-3,5-dieno", "1,3-hexadieno"] }
+      ],
+      "pista": "6 C con dobles enlaces en C1 y C3 → hexa-1,3-dieno."
+    },
+    {
+      "id": "f9-14", "tipo": "organico", "formula": "CH≡C-CH2-C≡CH",
+      "grupoPrincipal": "Diino (5 C)",
+      "nombres": { "iupac": "penta-1,4-diino" },
+      "nombreObjetivo": "penta-1,4-diino",
+      "pasos": [
+        { "pregunta": "Sufijo para dos triples enlaces", "objetivo": "-1,4-diino", "opciones": ["-1,4-diino", "-1,4-dieno", "-1,5-diino"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "penta-1,4-diino", "opciones": ["penta-1,4-diino", "1,4-pentadiino", "pent-1,4-ino"] }
+      ],
+      "pista": "5 C con triples enlaces en ambos extremos (C1 y C4) → penta-1,4-diino."
+    },
+    {
+      "id": "f9-15", "tipo": "organico", "formula": "CH2=CH-CH2-C≡CH",
+      "grupoPrincipal": "Enino (empate de extremos)",
+      "nombres": { "iupac": "pent-1-en-4-ino" },
+      "nombreObjetivo": "pent-1-en-4-ino",
+      "pasos": [
+        { "pregunta": "Empate en los extremos (1 vs 1): ¿quién lleva el 1?", "objetivo": "El doble enlace (-eno)", "opciones": ["El doble enlace (-eno)", "El triple enlace (-ino)", "El del medio"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "pent-1-en-4-ino", "opciones": ["pent-1-en-4-ino", "pent-4-en-1-ino", "pent-1-in-4-eno"], "trampa": "pent-4-en-1-ino" }
+      ],
+      "nota": "En empate de localizadores (1,4 vs 1,4), gana -eno por orden alfabético.",
+      "pista": "Como ambos empiezan en extremos opuestos, gana el doble enlace: 1-en-4-ino."
+    },
+    {
+      "id": "f9-16", "tipo": "organico", "formula": "CH≡C-CH=CH-CH3",
+      "grupoPrincipal": "Enino (sin empate)",
+      "nombres": { "iupac": "pent-3-en-1-ino" },
+      "nombreObjetivo": "pent-3-en-1-ino",
+      "pasos": [
+        { "pregunta": "Comparando series (1,3 vs 2,4), ¿quién lleva el 1?", "objetivo": "El triple enlace (da serie 1,3 < 2,4)", "opciones": ["El triple enlace (da serie 1,3 < 2,4)", "El doble enlace (daría 2,4)", "Se empieza siempre por el doble"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "pent-3-en-1-ino", "opciones": ["pent-3-en-1-ino", "pent-2-en-4-ino", "pent-1-in-3-eno"], "trampa": "pent-2-en-4-ino" }
+      ],
+      "nota": "Solo gana -eno si hay empate; aquí 1,3 es menor que 2,4, pero al escribir siempre va «-en-» antes que «-ino».",
+      "pista": "Numera desde la izquierda (triple=1, doble=3) y escribe en orden -en- luego -ino."
+    },
+    {
+      "id": "f9-17", "tipo": "organico", "formula": "CH2=C(CH2-CH3)-CH=CH2",
+      "grupoPrincipal": "Dieno ramificado",
+      "nombres": { "iupac": "2-etilbuta-1,3-dieno" },
+      "nombreObjetivo": "2-etilbuta-1,3-dieno",
+      "pasos": [
+        { "pregunta": "Cadena principal (debe contener ambos =)", "objetivo": "buta-1,3-dieno (4 C)", "opciones": ["buta-1,3-dieno (4 C)", "pent-1-eno (5 C)", "hexano (6 C)"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "2-etilbuta-1,3-dieno", "opciones": ["2-etilbuta-1,3-dieno", "3-etilbuta-1,3-dieno", "2-vinilbut-1-eno"] }
+      ],
+      "pista": "La cadena con ambos dobles enlaces es de 4 C y lleva un etil en C2 → 2-etilbuta-1,3-dieno."
+    }
+  ]
+}

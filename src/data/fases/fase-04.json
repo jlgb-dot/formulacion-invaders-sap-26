@@ -1,0 +1,91 @@
+{
+  "id": 4,
+  "bloque": "inorganica",
+  "titulo": "Hidróxidos",
+  "subtitulo": "Bases con estructura M(OH)x",
+  "mecanica": "ionizacion",
+  "intro": "Los hidróxidos son compuestos ternarios formados por un catión metálico (o amonio) y el grupo hidróxido (OH)⁻. Como el grupo (OH)⁻ vale siempre −1, el subíndice detrás del paréntesis te chiva directamente la valencia del metal. ¡Saca partido al Cañón de Enlace [3]!",
+  "gruposProtagonistas": [1, 2, 8, 10, 11, 12, 13, 14],
+  "pildoras": [
+    { "titulo": "Fórmula M(OH)x", "texto": "El grupo hidróxido (OH)⁻ tiene carga −1. Necesitas tantos OH⁻ como la valencia x del metal: Fe³⁺ → Fe(OH)₃." },
+    { "titulo": "Truco del paréntesis", "texto": "El número fuera del paréntesis te dice la valencia del metal al instante: Pb(OH)₄ = hidróxido de plomo(IV). Si x = 1, no hay paréntesis (NaOH)." },
+    { "titulo": "Stock vs. Composición", "texto": "En PAU se usa «hidróxido de metal(valencia)» (solo con paréntesis si el metal tiene varias valencias) o prefijos «trihidróxido de hierro»." },
+    { "titulo": "Cañón de Enlace [3]", "texto": "Dispara con la tecla [3] o [L] al grupo OH para acoplarlo directamente como (OH)⁻." }
+  ],
+  "compuestos": [
+    {
+      "id": "f4-01", "formula": "NaOH", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "Na", "no": 1, "n": 1 }, { "el": "OH", "no": -1, "n": 1 } ],
+      "nombres": { "composicion": "hidróxido de sodio", "stock": "hidróxido de sodio", "tradicional": "sosa cáustica" },
+      "pista": "Na⁺ + OH⁻ → NaOH (sin paréntesis porque el subíndice es 1)."
+    },
+    {
+      "id": "f4-02", "formula": "KOH", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "K", "no": 1, "n": 1 }, { "el": "OH", "no": -1, "n": 1 } ],
+      "nombres": { "composicion": "hidróxido de potasio", "stock": "hidróxido de potasio", "tradicional": "potasa cáustica" },
+      "pista": "K⁺ (grupo 1) + OH⁻ → KOH."
+    },
+    {
+      "id": "f4-03", "formula": "Ca(OH)2", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "Ca", "no": 2, "n": 1 }, { "el": "OH", "no": -1, "n": 2 } ],
+      "nombres": { "composicion": "dihidróxido de calcio", "stock": "hidróxido de calcio", "tradicional": "cal apagada" },
+      "pista": "Ca²⁺ necesita dos grupos OH⁻: Ca(OH)₂."
+    },
+    {
+      "id": "f4-04", "formula": "Mg(OH)2", "tipoEnlace": "ionico", "modo": "casas",
+      "atomos": [ { "el": "Mg", "no": 2, "n": 1 }, { "el": "OH", "no": -1, "n": 2 } ],
+      "nombres": { "composicion": "dihidróxido de magnesio", "stock": "hidróxido de magnesio", "tradicional": "leche de magnesia" },
+      "pista": "El magnesio (grupo 2) siempre es +2 → Mg(OH)₂."
+    },
+    {
+      "id": "f4-05", "formula": "Al(OH)3", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "Al", "no": 3, "n": 1 }, { "el": "OH", "no": -1, "n": 3 } ],
+      "nombres": { "composicion": "trihidróxido de aluminio", "stock": "hidróxido de aluminio", "tradicional": "hidróxido alumínico" },
+      "tradicionalEnDesuso": true,
+      "pista": "Al³⁺ + tres OH⁻ → Al(OH)₃. El aluminio solo tiene valencia +3."
+    },
+    {
+      "id": "f4-06", "formula": "Zn(OH)2", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "Zn", "no": 2, "n": 1 }, { "el": "OH", "no": -1, "n": 2 } ],
+      "nombres": { "composicion": "dihidróxido de cinc", "stock": "hidróxido de cinc", "tradicional": "hidróxido cíncico" },
+      "tradicionalEnDesuso": true,
+      "pista": "El cinc solo actúa con +2: no lleva número romano."
+    },
+    {
+      "id": "f4-07", "formula": "Fe(OH)2", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "Fe", "no": 2, "n": 1 }, { "el": "OH", "no": -1, "n": 2 } ],
+      "nombres": { "composicion": "dihidróxido de hierro", "stock": "hidróxido de hierro(II)", "tradicional": "hidróxido ferroso" },
+      "pista": "Dos grupos OH⁻ → el hierro actúa con +2: hierro(II)."
+    },
+    {
+      "id": "f4-08", "formula": "Fe(OH)3", "tipoEnlace": "ionico", "modo": "casas",
+      "atomos": [ { "el": "Fe", "no": 3, "n": 1 }, { "el": "OH", "no": -1, "n": 3 } ],
+      "nombres": { "composicion": "trihidróxido de hierro", "stock": "hidróxido de hierro(III)", "tradicional": "hidróxido férrico" },
+      "pista": "Tres grupos OH⁻ → el hierro actúa con +3: hierro(III)."
+    },
+    {
+      "id": "f4-09", "formula": "Cu(OH)2", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "Cu", "no": 2, "n": 1 }, { "el": "OH", "no": -1, "n": 2 } ],
+      "nombres": { "composicion": "dihidróxido de cobre", "stock": "hidróxido de cobre(II)", "tradicional": "hidróxido cúprico" },
+      "pista": "Cu²⁺ (su valencia mayor) con dos OH⁻ → Cu(OH)₂."
+    },
+    {
+      "id": "f4-10", "formula": "Pb(OH)4", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "Pb", "no": 4, "n": 1 }, { "el": "OH", "no": -1, "n": 4 } ],
+      "nombres": { "composicion": "tetrahidróxido de plomo", "stock": "hidróxido de plomo(IV)", "tradicional": "hidróxido plúmbico" },
+      "pista": "Pb: +2 y +4. Aquí el subíndice 4 delata plomo(IV)."
+    },
+    {
+      "id": "f4-11", "formula": "Ni(OH)3", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "Ni", "no": 3, "n": 1 }, { "el": "OH", "no": -1, "n": 3 } ],
+      "nombres": { "composicion": "trihidróxido de níquel", "stock": "hidróxido de níquel(III)", "tradicional": "hidróxido niquélico" },
+      "pista": "Níquel (+2, +3): con tres OH⁻ actúa con +3."
+    },
+    {
+      "id": "f4-12", "formula": "NH4OH", "tipoEnlace": "ionico", "modo": "casas",
+      "atomos": [ { "el": "NH4", "no": 1, "n": 1 }, { "el": "OH", "no": -1, "n": 1 } ],
+      "nombres": { "composicion": "hidróxido de amonio", "stock": "hidróxido de amonio" },
+      "pista": "Amonio (NH₄⁺, +1) + hidróxido (OH⁻, −1) → NH₄OH (amoniaco acuoso)."
+    }
+  ]
+}

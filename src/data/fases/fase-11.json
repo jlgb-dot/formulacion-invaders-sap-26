@@ -1,0 +1,148 @@
+{
+  "id": 11,
+  "bloque": "organica",
+  "titulo": "Derivados halogenados",
+  "subtitulo": "Fluoro-, cloro-, bromo-, yodo-",
+  "mecanica": "organica",
+  "intro": "Los halógenos (F, Cl, Br, I) nunca llevan sufijo: siempre se nombran como prefijos (fluoro-, cloro-, bromo-, yodo-) con su localizador y compiten en igualdad alfabética con los radicales alquilo. Si hay un enlace múltiple (= o ≡), la insaturación manda.",
+  "gruposProtagonistas": [1, 14, 17],
+  "pildoras": [
+    { "titulo": "Halógenos siempre prefijos", "texto": "F = fluoro-, Cl = cloro-, Br = bromo-, I = yodo-. Nunca cambian la terminación del hidrocarburo." },
+    { "titulo": "Igualdad con radicales", "texto": "Si solo hay enlaces simples, halógenos y radicales alquilo tienen la misma prioridad: localizadores mínimos y orden alfabético." },
+    { "titulo": "Si hay = o ≡", "texto": "Los dobles y triples enlaces mandan en la numeración sobre los halógenos (ej. 3-cloroprop-1-eno)." }
+  ],
+  "compuestos": [
+    {
+      "id": "f11-01", "tipo": "organico", "formula": "CH3Cl",
+      "grupoPrincipal": "Haluro de alquilo (1 C)",
+      "nombres": { "iupac": "clorometano" },
+      "nombreObjetivo": "clorometano",
+      "pasos": [
+        { "pregunta": "Prefijo del átomo de Cl", "objetivo": "cloro-", "opciones": ["cloro-", "cloruro-", "clor-"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "clorometano", "opciones": ["clorometano", "1-cloroetano", "triclorometano"] }
+      ],
+      "pista": "Un cloro en el metano → clorometano."
+    },
+    {
+      "id": "f11-02", "tipo": "organico", "formula": "CHCl3",
+      "grupoPrincipal": "Polihalogenado (1 C)",
+      "nombres": { "iupac": "triclorometano", "tradicional": "cloroformo" },
+      "nombreObjetivo": "triclorometano",
+      "pasos": [
+        { "pregunta": "Prefijo multiplicador para 3 cloros", "objetivo": "tricloro-", "opciones": ["tricloro-", "cloro-", "tetracloro-"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "triclorometano", "opciones": ["triclorometano", "tetraclorometano", "clorometano"] }
+      ],
+      "pista": "Tres átomos de Cl sustituyendo H del metano → triclorometano (vulgar: cloroformo)."
+    },
+    {
+      "id": "f11-03", "tipo": "organico", "formula": "CCl4",
+      "grupoPrincipal": "Tetrahalogenado",
+      "nombres": { "iupac": "tetraclorometano", "tradicional": "tetracloruro de carbono" },
+      "nombreObjetivo": "tetraclorometano",
+      "pasos": [
+        { "pregunta": "Número de átomos de Cl en CCl₄", "objetivo": "4 → tetracloro-", "opciones": ["4 → tetracloro-", "3 → tricloro-", "2 → dicloro-"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "tetraclorometano", "opciones": ["tetraclorometano", "triclorometano", "diclorometano"] }
+      ],
+      "pista": "Cuatro cloros sobre 1 carbono → tetraclorometano."
+    },
+    {
+      "id": "f11-04", "tipo": "organico", "formula": "CH3-CH2-Br",
+      "grupoPrincipal": "Haluro de alquilo (2 C)",
+      "nombres": { "iupac": "bromoetano" },
+      "nombreObjetivo": "bromoetano",
+      "pasos": [
+        { "pregunta": "¿Hace falta «1-» en bromoetano?", "objetivo": "No (ambos C son equivalentes)", "opciones": ["No (ambos C son equivalentes)", "Sí: 2-bromoetano", "Sí: 1-bromometano"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "bromoetano", "opciones": ["bromoetano", "2-bromoetano", "bromometano"] }
+      ],
+      "pista": "En el etano todas las posiciones son equivalentes → bromoetano."
+    },
+    {
+      "id": "f11-05", "tipo": "organico", "formula": "CH3-CHF-CH3",
+      "grupoPrincipal": "Haluro de alquilo (3 C)",
+      "nombres": { "iupac": "2-fluoropropano" },
+      "nombreObjetivo": "2-fluoropropano",
+      "pasos": [
+        { "pregunta": "Prefijo ortográfico correcto del flúor", "objetivo": "fluoro- (con «o»)", "opciones": ["fluoro- (con «o»)", "fluor- (sin «o»)", "flor-"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "2-fluoropropano", "opciones": ["2-fluoropropano", "2-fluorpropano", "1-fluoropropano"], "trampa": "2-fluorpropano" }
+      ],
+      "pista": "¡Ojo ortografía PAU! Se escribe «fluoro-» (no «fluor-»). En C2 del propano → 2-fluoropropano."
+    },
+    {
+      "id": "f11-06", "tipo": "organico", "formula": "CH2I-CH2I",
+      "grupoPrincipal": "Dihalogenado (2 C)",
+      "nombres": { "iupac": "1,2-diyodoetano" },
+      "nombreObjetivo": "1,2-diyodoetano",
+      "pasos": [
+        { "pregunta": "Reparto de los 2 átomos de yodo", "objetivo": "Uno en C1 y otro en C2 → 1,2-diyodo-", "opciones": ["Uno en C1 y otro en C2 → 1,2-diyodo-", "Ambos en C1 → 1,1-diyodo-", "Solo diyodo-"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "1,2-diyodoetano", "opciones": ["1,2-diyodoetano", "1,1-diyodoetano", "diyodoetano"] }
+      ],
+      "pista": "Aquí sí hacen falta localizadores para distinguir 1,2-diyodoetano del 1,1-diyodoetano."
+    },
+    {
+      "id": "f11-07", "tipo": "organico", "formula": "CH3-CHCl-CH2-CH3",
+      "grupoPrincipal": "Haluro de alquilo (4 C)",
+      "nombres": { "iupac": "2-clorobutano" },
+      "nombreObjetivo": "2-clorobutano",
+      "pasos": [
+        { "pregunta": "Localizador mínimo del cloro", "objetivo": "C2 (desde izquierda)", "opciones": ["C2 (desde izquierda)", "C3 (desde derecha)", "C1"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "2-clorobutano", "opciones": ["2-clorobutano", "3-clorobutano", "2-cloropropano"], "trampa": "3-clorobutano" }
+      ],
+      "pista": "Cadena de 4 C, cloro en el segundo carbono → 2-clorobutano."
+    },
+    {
+      "id": "f11-08", "tipo": "organico", "formula": "CH2=CH-Cl",
+      "grupoPrincipal": "Alqueno halogenado",
+      "nombres": { "iupac": "cloroeteno", "tradicional": "cloruro de vinilo" },
+      "nombreObjetivo": "cloroeteno",
+      "pasos": [
+        { "pregunta": "Cadena insaturada base", "objetivo": "eteno (2 C con =)", "opciones": ["eteno (2 C con =)", "etano", "propeno"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "cloroeteno", "opciones": ["cloroeteno", "cloroetano", "2-cloroeteno"] }
+      ],
+      "pista": "Eteno con un sustituyente cloro → cloroeteno (monómero del PVC)."
+    },
+    {
+      "id": "f11-09", "tipo": "organico", "formula": "CH3-CHBr-CH(CH3)-CH3",
+      "grupoPrincipal": "Haluro ramificado",
+      "nombres": { "iupac": "2-bromo-3-metilbutano" },
+      "nombreObjetivo": "2-bromo-3-metilbutano",
+      "pasos": [
+        { "pregunta": "Orden alfabético entre bromo y metil", "objetivo": "Bromo antes que metil (B < M)", "opciones": ["Bromo antes que metil (B < M)", "Metil antes que bromo", "Empieza metil en C2"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "2-bromo-3-metilbutano", "opciones": ["2-bromo-3-metilbutano", "3-bromo-2-metilbutano", "3-metil-2-bromobutano"], "trampa": "3-bromo-2-metilbutano" }
+      ],
+      "pista": "En empate 2,3 desde ambos extremos, gana el primero alfabéticamente (bromo = C2) → 2-bromo-3-metilbutano."
+    },
+    {
+      "id": "f11-10", "tipo": "organico", "formula": "CH3-CHCl-CH(CH2-CH3)-CH2-CH3",
+      "grupoPrincipal": "Haluro polirramificado",
+      "nombres": { "iupac": "2-cloro-3-etilpentano" },
+      "nombreObjetivo": "2-cloro-3-etilpentano",
+      "pasos": [
+        { "pregunta": "Orden alfabético: cloro vs etil", "objetivo": "cloro- antes que etil- (C < E)", "opciones": ["cloro- antes que etil- (C < E)", "etil- antes que cloro-", "por mayor masa"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "2-cloro-3-etilpentano", "opciones": ["2-cloro-3-etilpentano", "3-etil-2-cloropentano", "4-cloro-3-etilpentano"] }
+      ],
+      "pista": "Pentano con localizadores 2,3 (< 3,4). Alfabéticamente C (cloro) va antes que E (etil)."
+    },
+    {
+      "id": "f11-11", "tipo": "organico", "formula": "1,4-Br,Cl-C6H4",
+      "grupoPrincipal": "Aromático dihalogenado",
+      "nombres": { "iupac": "1-bromo-4-clorobenceno", "aceptado": "p-bromoclorobenceno" },
+      "nombreObjetivo": "1-bromo-4-clorobenceno",
+      "pasos": [
+        { "pregunta": "Posición 1,4 y prioridad de C1", "objetivo": "1-bromo (B < C) en para", "opciones": ["1-bromo (B < C) en para", "1-cloro-4-bromobenceno", "orto (1,2)"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "1-bromo-4-clorobenceno", "opciones": ["1-bromo-4-clorobenceno", "1-cloro-4-bromobenceno", "1-bromo-3-clorobenceno"] }
+      ],
+      "pista": "Posiciones 1,4 = para. Como es simétrico, C1 para el primero alfabético (bromo)."
+    },
+    {
+      "id": "f11-12", "tipo": "organico", "formula": "CH2=CH-CH2-Cl",
+      "grupoPrincipal": "Alqueno halogenado",
+      "nombres": { "iupac": "3-cloroprop-1-eno" },
+      "nombreObjetivo": "3-cloroprop-1-eno",
+      "pasos": [
+        { "pregunta": "¿Quién manda al numerar la cadena?", "objetivo": "El doble enlace C=C (C1)", "opciones": ["El doble enlace C=C (C1)", "El cloro (sería C1)", "Da igual el extremo"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "3-cloroprop-1-eno", "opciones": ["3-cloroprop-1-eno", "1-cloroprop-2-eno", "1-cloropropeno"], "trampa": "1-cloroprop-2-eno" }
+      ],
+      "pista": "El doble enlace tiene prioridad sobre el halógeno → prop-1-eno con Cl en C3: 3-cloroprop-1-eno."
+    }
+  ]
+}

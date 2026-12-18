@@ -1,0 +1,111 @@
+{
+  "id": 16,
+  "bloque": "jefe",
+  "titulo": "La Prueba PAU (Andalucía)",
+  "subtitulo": "Oleadas mixtas de Inorgánica y Orgánica bajo presión",
+  "mecanica": "mixta",
+  "esBossFinal": true,
+  "intro": "¡Has llegado a la prueba definitiva! Demuestra todo lo aprendido en Formulación Inorgánica y Orgánica según la normativa IUPAC 2005 y derrota al Jefe Final «EL EXAMEN PAU» en 3 actos. Si entraste con el Botón Mágico, cuentas con el Kit de Graduación completo y Super Saiyan God Overdrive [F].",
+  "gruposProtagonistas": [1, 2, 6, 7, 8, 11, 13, 14, 15, 16, 17],
+  "pildoras": [
+    { "titulo": "Trampas clásicas de Inorgánica", "texto": "Peróxidos (O₂²⁻): NO simplifiques el 2 (H₂O₂). Haluros de oxígeno: nombra primero el halógeno (OF₂ = difluoruro de oxígeno)." },
+    { "titulo": "Oso chiquito, pico de pato + Sales ácidas", "texto": "Ácido -oso → sal -ito · Ácido -ico → sal -ato. En sales ácidas indica los H supervivientes (NaHCO₃ = hidrogenocarbonato de sodio, sin «bi-»)." },
+    { "titulo": "Localizadores IUPAC 2005 (Orgánica)", "texto": "El número va pegado al sufijo: «but-2-eno», nunca «2-buteno». En empate = vs ≡ gana -eno. En benceno: O-Me-Pa (1,2 / 1,3 / 1,4)." },
+    { "titulo": "Escala de Prioridad Polifuncional", "texto": "Ácidos > Ésteres > Amidas > Nitrilos > Aldehídos > Cetonas > Alcoholes > Aminas > Éteres. Solo el #1 da el sufijo." }
+  ],
+  "compuestos": [
+    {
+      "id": "f16-01", "formula": "H2O2", "tipoEnlace": "covalente",
+      "atomos": [ { "el": "H", "no": 1, "n": 2 }, { "el": "O2", "no": -2, "n": 1 } ],
+      "nombres": { "composicion": "dióxido de dihidrógeno", "tradicional": "peróxido de hidrógeno", "aceptado": "agua oxigenada" },
+      "nombreObjetivo": "peróxido de hidrógeno",
+      "nota": "En los peróxidos (O₂²⁻) NUNCA se simplifica el subíndice 2.",
+      "pista": "2 H⁺ (+1) + grupo peróxido O₂²⁻ (−2) → H₂O₂."
+    },
+    {
+      "id": "f16-02", "tipo": "organico", "formula": "CH3-CH=CH-CH3",
+      "grupoPrincipal": "Alqueno (4 C) · IUPAC 2005",
+      "nombres": { "iupac": "but-2-eno" },
+      "nombreObjetivo": "but-2-eno",
+      "pasos": [
+        { "pregunta": "Regla PAU de colocación del localizador", "objetivo": "Pegado al sufijo (-2-eno)", "opciones": ["Pegado al sufijo (-2-eno)", "Delante de la cadena (2-buteno)", "Al final (buteno-2)"], "trampa": "Delante de la cadena (2-buteno)" },
+        { "pregunta": "Nombre IUPAC 2005 correcto", "objetivo": "but-2-eno", "opciones": ["but-2-eno", "2-buteno", "but-1-eno"], "trampa": "2-buteno" }
+      ],
+      "pista": "En PAU Andalucía el localizador va pegado al sufijo: but-2-eno."
+    },
+    {
+      "id": "f16-03", "formula": "OF2", "tipoEnlace": "covalente", "modo": "casas",
+      "atomos": [ { "el": "O", "no": 2, "n": 1 }, { "el": "F", "no": -1, "n": 2 } ],
+      "nombres": { "composicion": "difluoruro de oxígeno" },
+      "nombreObjetivo": "difluoruro de oxígeno",
+      "nota": "El flúor es más electronegativo que el oxígeno → es un fluoruro, no un óxido.",
+      "pista": "Casa del O con +2 y Casa del F con −1 → difluoruro de oxígeno."
+    },
+    {
+      "id": "f16-04", "tipo": "organico", "formula": "CH2=CH-CH2-C≡CH",
+      "grupoPrincipal": "Enino (empate de extremos)",
+      "nombres": { "iupac": "pent-1-en-4-ino" },
+      "nombreObjetivo": "pent-1-en-4-ino",
+      "pasos": [
+        { "pregunta": "Empate en extremos (= vs ≡): ¿quién recibe el 1?", "objetivo": "El doble enlace (-eno)", "opciones": ["El doble enlace (-eno)", "El triple enlace (-ino)", "El carbono central"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "pent-1-en-4-ino", "opciones": ["pent-1-en-4-ino", "pent-4-en-1-ino", "pent-1-in-4-eno"], "trampa": "pent-4-en-1-ino" }
+      ],
+      "pista": "Cuando doble y triple enlace empatan desde los extremos, gana -eno → pent-1-en-4-ino."
+    },
+    {
+      "id": "f16-05", "formula": "H2SO4", "tipoEnlace": "covalente",
+      "atomos": [ { "el": "H", "no": 1, "n": 2 }, { "el": "SO4", "no": -2, "n": 1 } ],
+      "nombres": { "composicion": "dihidrogeno(tetraoxidosulfato)", "hidrogeno": "dihidrogeno(tetraoxidosulfato)", "tradicional": "ácido sulfúrico" },
+      "nombreObjetivo": "ácido sulfúrico",
+      "pista": "Azufre con +6 (valencia máxima de {2, 4, 6}): ácido sulfúrico (2 H⁺ + SO₄²⁻)."
+    },
+    {
+      "id": "f16-06", "tipo": "organico", "formula": "1,4-(CH3)2-C6H4",
+      "grupoPrincipal": "Aromático disustituido",
+      "nombres": { "iupac": "1,4-dimetilbenceno", "aceptado": "p-dimetilbenceno", "tradicional": "p-xileno" },
+      "nombreObjetivo": "1,4-dimetilbenceno",
+      "pasos": [
+        { "pregunta": "Posición 1,4 en el benceno («O-Me-Pa»)", "objetivo": "para (p-) · enfrentados", "opciones": ["para (p-) · enfrentados", "orto (o-) · 1,2", "meta (m-) · 1,3"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "1,4-dimetilbenceno", "opciones": ["1,4-dimetilbenceno", "1,3-dimetilbenceno", "1,2-dimetilciclohexano"] }
+      ],
+      "pista": "O-Me-Pa: 1,4 son posiciones enfrentadas (para) → 1,4-dimetilbenceno."
+    },
+    {
+      "id": "f16-07", "formula": "Fe2(SO4)3", "tipoEnlace": "ionico", "modo": "casas",
+      "atomos": [ { "el": "Fe", "no": 3, "n": 2 }, { "el": "SO4", "no": -2, "n": 3 } ],
+      "nombres": { "stock": "sulfato de hierro(III)", "composicion": "tris(tetraoxidosulfato) de dihierro", "tradicional": "sulfato férrico" },
+      "nombreObjetivo": "sulfato de hierro(III)",
+      "pista": "Ácido sulfúrico (-ico) → anión sulfato (-ato). 2 Fe³⁺ + 3 SO₄²⁻ → Fe₂(SO₄)₃."
+    },
+    {
+      "id": "f16-08", "tipo": "organico", "formula": "CH3-COO-CH2-CH3",
+      "grupoPrincipal": "Éster (2 + 2 C)",
+      "nombres": { "iupac": "etanoato de etilo", "tradicional": "acetato de etilo" },
+      "nombreObjetivo": "etanoato de etilo",
+      "pasos": [
+        { "pregunta": "Parte que recibe el sufijo «-oato»", "objetivo": "CH3-COO- (lleva el C=O)", "opciones": ["CH3-COO- (lleva el C=O)", "-CH2-CH3 tras el O", "Todo unido como éter"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "etanoato de etilo", "opciones": ["etanoato de etilo", "etoxietano", "propanoato de metilo"] }
+      ],
+      "pista": "2 C con el carbonilo (etanoato) + 2 C del alcohol (de etilo) → etanoato de etilo."
+    },
+    {
+      "id": "f16-09", "formula": "NaHCO3", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "Na", "no": 1, "n": 1 }, { "el": "HCO3", "no": -1, "n": 1 } ],
+      "nombres": { "tradicional": "hidrogenocarbonato de sodio", "composicion": "hidrogeno(trioxidocarbonato) de sodio", "aceptado": "bicarbonato sódico (vulgar)" },
+      "nombreObjetivo": "hidrogenocarbonato de sodio",
+      "nota": "En la PAU evita el término vulgar «bicarbonato»; usa hidrogenocarbonato.",
+      "pista": "Na⁺ + HCO₃⁻ (1 H superviviente del H₂CO₃) → hidrogenocarbonato de sodio."
+    },
+    {
+      "id": "f16-10", "tipo": "organico", "formula": "CH3-CH(OH)-COOH",
+      "grupoPrincipal": "Polifuncional: Ácido > Alcohol",
+      "nombres": { "iupac": "ácido 2-hidroxipropanoico", "tradicional": "ácido láctico" },
+      "nombreObjetivo": "ácido 2-hidroxipropanoico",
+      "pasos": [
+        { "pregunta": "Grupo prioritario que da sufijo y C1", "objetivo": "Ácido -COOH (-OH pasa a hidroxi-)", "opciones": ["Ácido -COOH (-OH pasa a hidroxi-)", "Alcohol -OH (C1 en -OH)", "Cetona -CO-"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "ácido 2-hidroxipropanoico", "opciones": ["ácido 2-hidroxipropanoico", "ácido 3-hidroxipropanoico", "2-carboxipropan-1-ol"] }
+      ],
+      "pista": "El ácido carboxílico es el rey: C1 en -COOH y el -OH en C2 va como prefijo 2-hidroxi-."
+    }
+  ]
+}

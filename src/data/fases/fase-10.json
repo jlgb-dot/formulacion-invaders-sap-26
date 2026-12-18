@@ -1,0 +1,148 @@
+{
+  "id": 10,
+  "bloque": "organica",
+  "titulo": "Alicíclicos y aromáticos",
+  "subtitulo": "Ciclos, benceno y posiciones orto/meta/para",
+  "mecanica": "organica",
+  "intro": "Cuando la cadena se cierra nace un ciclo («ciclo-»). Y si el anillo es aromático de 6 C con dobles enlaces alternos es el BENCENO. Con dos sustituyentes en el benceno recuerda: «O-Me-Pa» → Orto (1,2), Meta (1,3), Para (1,4).",
+  "gruposProtagonistas": [1, 14],
+  "pildoras": [
+    { "titulo": "O-Me-Pa en el benceno", "texto": "Orto (o-) = 1,2 (vecinos) · Meta (m-) = 1,3 (uno por medio) · Para (p-) = 1,4 (enfrentados)." },
+    { "titulo": "Doble enlace en ciclos", "texto": "En un cicloalqueno, el doble enlace SIEMPRE ocupa los carbonos C1 y C2." },
+    { "titulo": "Aromáticos clave PAU", "texto": "Metilbenceno = tolueno · Etenilbenceno = estireno (vinilbenceno)." }
+  ],
+  "compuestos": [
+    {
+      "id": "f10-01", "tipo": "organico", "formula": "C3H6 (ciclo)",
+      "grupoPrincipal": "Cicloalcano (3 C)",
+      "nombres": { "iupac": "ciclopropano" },
+      "nombreObjetivo": "ciclopropano",
+      "pasos": [
+        { "pregunta": "Prefijo de cadena cerrada de 3 C", "objetivo": "cicloprop-", "opciones": ["cicloprop-", "prop-", "ciclobut-"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "ciclopropano", "opciones": ["ciclopropano", "propeno", "cicloetano"] }
+      ],
+      "pista": "Anillo triangular de 3 CH₂ → ciclopropano."
+    },
+    {
+      "id": "f10-02", "tipo": "organico", "formula": "C4H8 (ciclo)",
+      "grupoPrincipal": "Cicloalcano (4 C)",
+      "nombres": { "iupac": "ciclobutano" },
+      "nombreObjetivo": "ciclobutano",
+      "pasos": [
+        { "pregunta": "Prefijo de anillo cuadrado de 4 C", "objetivo": "ciclobut-", "opciones": ["ciclobut-", "cicloprop-", "ciclopent-"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "ciclobutano", "opciones": ["ciclobutano", "butano", "ciclobuteno"] }
+      ],
+      "pista": "Anillo de 4 carbonos saturados → ciclobutano."
+    },
+    {
+      "id": "f10-03", "tipo": "organico", "formula": "C5H8 (ciclo, 1=)",
+      "grupoPrincipal": "Cicloalqueno (5 C)",
+      "nombres": { "iupac": "ciclopenteno" },
+      "nombreObjetivo": "ciclopenteno",
+      "pasos": [
+        { "pregunta": "¿Hace falta poner «-1-» si solo hay un = en el ciclo?", "objetivo": "No: ciclopenteno", "opciones": ["No: ciclopenteno", "Sí: ciclopent-1-eno", "Sí: ciclopent-2-eno"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "ciclopenteno", "opciones": ["ciclopenteno", "ciclopentano", "ciclohexeno"] }
+      ],
+      "pista": "Anillo de 5 C con un doble enlace (por definición C1=C2) → ciclopenteno."
+    },
+    {
+      "id": "f10-04", "tipo": "organico", "formula": "C6H11-CH3 (ciclo)",
+      "grupoPrincipal": "Cicloalcano sustituido",
+      "nombres": { "iupac": "metilciclohexano" },
+      "nombreObjetivo": "metilciclohexano",
+      "pasos": [
+        { "pregunta": "Anillo base de 6 C saturado", "objetivo": "ciclohexano", "opciones": ["ciclohexano", "benceno", "ciclopentano"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "metilciclohexano", "opciones": ["metilciclohexano", "1-metilciclohexano", "tolueno"] }
+      ],
+      "pista": "Con un único sustituyente en el anillo no se escribe «1-» → metilciclohexano."
+    },
+    {
+      "id": "f10-05", "tipo": "organico", "formula": "1,3-(CH3)2-C6H10 (ciclo)",
+      "grupoPrincipal": "Cicloalcano disustituido",
+      "nombres": { "iupac": "1,3-dimetilciclohexano" },
+      "nombreObjetivo": "1,3-dimetilciclohexano",
+      "pasos": [
+        { "pregunta": "Camino corto alrededor del anillo", "objetivo": "1,3 (sentido más corto)", "opciones": ["1,3 (sentido más corto)", "1,5 (sentido largo)", "2,4"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "1,3-dimetilciclohexano", "opciones": ["1,3-dimetilciclohexano", "1,5-dimetilciclohexano", "m-dimetilciclohexano"] }
+      ],
+      "pista": "«o-, m-, p-» es solo para el benceno; en ciclohexano usamos números mínimos → 1,3-dimetilciclohexano."
+    },
+    {
+      "id": "f10-06", "tipo": "organico", "formula": "3-CH3-C6H9 (ciclo, 1=)",
+      "grupoPrincipal": "Cicloalqueno sustituido",
+      "nombres": { "iupac": "3-metilciclohexeno" },
+      "nombreObjetivo": "3-metilciclohexeno",
+      "pasos": [
+        { "pregunta": "Regla para numerar el ciclohexeno", "objetivo": "El = pasa por C1 y C2 hacia el metil", "opciones": ["El = pasa por C1 y C2 hacia el metil", "El metil lleva el C1", "Al revés dando 6"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "3-metilciclohexeno", "opciones": ["3-metilciclohexeno", "1-metilciclohex-2-eno", "6-metilciclohexeno"] }
+      ],
+      "pista": "Recorriendo C1→C2 por el doble enlace hacia el sustituyente, el metil queda en C3 → 3-metilciclohexeno."
+    },
+    {
+      "id": "f10-07", "tipo": "organico", "formula": "C6H6 (anillo)",
+      "grupoPrincipal": "Hidrocarburo aromático",
+      "nombres": { "iupac": "benceno" },
+      "nombreObjetivo": "benceno",
+      "pasos": [
+        { "pregunta": "Anillo hexagonal resonante C6H6", "objetivo": "benceno", "opciones": ["benceno", "ciclohexano", "ciclohexeno"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "benceno", "opciones": ["benceno", "ciclohexatrieno", "naftaleno"] }
+      ],
+      "pista": "El anillo aromático por excelencia de 6 carbonos → benceno."
+    },
+    {
+      "id": "f10-08", "tipo": "organico", "formula": "C6H5-CH3",
+      "grupoPrincipal": "Aromático monosustituido",
+      "nombres": { "iupac": "metilbenceno", "aceptado": "tolueno" },
+      "nombreObjetivo": "metilbenceno",
+      "pasos": [
+        { "pregunta": "Sustituyente unido al benceno", "objetivo": "metil (-CH3)", "opciones": ["metil (-CH3)", "etil (-CH2-CH3)", "fenil"] },
+        { "pregunta": "Nombre IUPAC / aceptado", "objetivo": "metilbenceno", "opciones": ["metilbenceno", "fenilmetano", "metilciclohexano"] }
+      ],
+      "pista": "Un metil sobre el benceno es el metilbenceno (nombre aceptado muy común: tolueno)."
+    },
+    {
+      "id": "f10-09", "tipo": "organico", "formula": "C6H5-CH=CH2",
+      "grupoPrincipal": "Aromático insaturado",
+      "nombres": { "iupac": "etenilbenceno", "aceptado": "estireno / vinilbenceno" },
+      "nombreObjetivo": "etenilbenceno",
+      "pasos": [
+        { "pregunta": "Nombre del grupo -CH=CH2 como radical", "objetivo": "etenil (o vinil)", "opciones": ["etenil (o vinil)", "etil", "bencil"] },
+        { "pregunta": "Nombre sistemático IUPAC", "objetivo": "etenilbenceno", "opciones": ["etenilbenceno", "etilbenceno", "metilbenceno"] }
+      ],
+      "pista": "El grupo -CH=CH₂ sobre el benceno da el etenilbenceno (comercialmente estireno)."
+    },
+    {
+      "id": "f10-10", "tipo": "organico", "formula": "1,2-(CH3)2-C6H4",
+      "grupoPrincipal": "Benceno orto (1,2)",
+      "nombres": { "iupac": "1,2-dimetilbenceno", "aceptado": "o-dimetilbenceno", "tradicional": "o-xileno" },
+      "nombreObjetivo": "1,2-dimetilbenceno",
+      "pasos": [
+        { "pregunta": "Posición 1,2 en benceno («O-Me-Pa»)", "objetivo": "orto (o-) · vecinos", "opciones": ["orto (o-) · vecinos", "meta (m-) · 1,3", "para (p-) · 1,4"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "1,2-dimetilbenceno", "opciones": ["1,2-dimetilbenceno", "1,3-dimetilbenceno", "1,4-dimetilbenceno"] }
+      ],
+      "pista": "Posiciones 1,2 (vecinos) = orto → 1,2-dimetilbenceno u o-dimetilbenceno."
+    },
+    {
+      "id": "f10-11", "tipo": "organico", "formula": "1,3-(CH3)(CH2-CH3)-C6H4",
+      "grupoPrincipal": "Benceno meta (1,3)",
+      "nombres": { "iupac": "1-etil-3-metilbenceno", "aceptado": "m-etilmetilbenceno" },
+      "nombreObjetivo": "1-etil-3-metilbenceno",
+      "pasos": [
+        { "pregunta": "Posición 1,3 («O-Me-Pa») y orden alfabético", "objetivo": "meta (m-) · etil en 1, metil en 3", "opciones": ["meta (m-) · etil en 1, metil en 3", "orto (o-) · metil en 1", "para (p-) · 1,4"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "1-etil-3-metilbenceno", "opciones": ["1-etil-3-metilbenceno", "1-metil-3-etilbenceno", "1-etil-4-metilbenceno"] }
+      ],
+      "pista": "En igualdad de posiciones (1,3), el C1 se asigna al primero por orden alfabético: 1-etil-3-metilbenceno."
+    },
+    {
+      "id": "f10-12", "tipo": "organico", "formula": "1,4-(CH3)2-C6H4",
+      "grupoPrincipal": "Benceno para (1,4)",
+      "nombres": { "iupac": "1,4-dimetilbenceno", "aceptado": "p-dimetilbenceno", "tradicional": "p-xileno" },
+      "nombreObjetivo": "1,4-dimetilbenceno",
+      "pasos": [
+        { "pregunta": "Posición 1,4 («O-Me-Pa»)", "objetivo": "para (p-) · enfrentados", "opciones": ["para (p-) · enfrentados", "meta (m-) · 1,3", "orto (o-) · 1,2"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "1,4-dimetilbenceno", "opciones": ["1,4-dimetilbenceno", "1,3-dimetilbenceno", "1,2-dimetilbenceno"] }
+      ],
+      "pista": "Enfrentados en el anillo (1 y 4) = para → 1,4-dimetilbenceno o p-dimetilbenceno."
+    }
+  ]
+}

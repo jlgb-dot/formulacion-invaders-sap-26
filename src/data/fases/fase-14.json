@@ -1,0 +1,148 @@
+{
+  "id": 14,
+  "bloque": "organica",
+  "titulo": "Oxigenados III",
+  "subtitulo": "Ácidos carboxílicos y ésteres",
+  "mecanica": "organica",
+  "intro": "El ácido carboxílico (-COOH) es el rey de la prioridad orgánica: siempre ocupa el carbono 1, empieza por «ácido» y acaba en «-oico». Si pierde el H del -OH y se une a un radical nace un ÉSTER (-COO-): parte con C=O en «-oato» + «de» + radical en «-ilo».",
+  "gruposProtagonistas": [1, 14, 16],
+  "pildoras": [
+    { "titulo": "Ácido (-COOH) → el rey", "texto": "Siempre va en C1 (sin localizador). Empieza por «ácido» y acaba en «-oico» (ej. ácido etanoico)." },
+    { "titulo": "Éster (-COO-): hijo de ácido y alcohol", "texto": "La parte que incluye el C=O termina en «-oato», seguida de «de ...-ilo» (ej. etanoato de metilo)." },
+    { "titulo": "Ojo al contar los C del ácido/éster", "texto": "El carbono del propio grupo -COOH o -COO- SÍ se cuenta en la cadena principal (CH3-COOH son 2 C = etanoico)." }
+  ],
+  "compuestos": [
+    {
+      "id": "f14-01", "tipo": "organico", "formula": "H-COOH",
+      "grupoPrincipal": "Ácido carboxílico (1 C)",
+      "nombres": { "iupac": "ácido metanoico", "tradicional": "ácido fórmico" },
+      "nombreObjetivo": "ácido metanoico",
+      "pasos": [
+        { "pregunta": "Número de carbonos en H-COOH", "objetivo": "1 C → metanoico", "opciones": ["1 C → metanoico", "2 C → etanoico", "Es un aldehído"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "ácido metanoico", "opciones": ["ácido metanoico", "ácido etanoico", "metanoato de hidrógeno"] }
+      ],
+      "pista": "El ácido de 1 solo carbono → ácido metanoico (en hormigas: ácido fórmico)."
+    },
+    {
+      "id": "f14-02", "tipo": "organico", "formula": "CH3-COOH",
+      "grupoPrincipal": "Ácido carboxílico (2 C)",
+      "nombres": { "iupac": "ácido etanoico", "tradicional": "ácido acético" },
+      "nombreObjetivo": "ácido etanoico",
+      "pasos": [
+        { "pregunta": "Total de carbonos contando el del -COOH", "objetivo": "2 C → etanoico", "opciones": ["2 C → etanoico", "1 C → metanoico", "3 C → propanoico"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "ácido etanoico", "opciones": ["ácido etanoico", "ácido metanoico", "etanoato"] }
+      ],
+      "pista": "El ácido del vinagre tiene 2 C (CH₃ + COOH) → ácido etanoico (acético)."
+    },
+    {
+      "id": "f14-03", "tipo": "organico", "formula": "CH3-CH2-COOH",
+      "grupoPrincipal": "Ácido carboxílico (3 C)",
+      "nombres": { "iupac": "ácido propanoico" },
+      "nombreObjetivo": "ácido propanoico",
+      "pasos": [
+        { "pregunta": "Sufijo del ácido carboxílico", "objetivo": "ácido ...-oico", "opciones": ["ácido ...-oico", "ácido ...-ico", "...-oato"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "ácido propanoico", "opciones": ["ácido propanoico", "ácido etanoico", "ácido butanoico"] }
+      ],
+      "pista": "3 carbonos terminados en -COOH → ácido propanoico."
+    },
+    {
+      "id": "f14-04", "tipo": "organico", "formula": "CH3-CH(CH3)-COOH",
+      "grupoPrincipal": "Ácido ramificado",
+      "nombres": { "iupac": "ácido 2-metilpropanoico" },
+      "nombreObjetivo": "ácido 2-metilpropanoico",
+      "pasos": [
+        { "pregunta": "Carbono 1 de la cadena", "objetivo": "El C del grupo -COOH", "opciones": ["El C del grupo -COOH", "El carbono del metil", "El CH3 izquierdo"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "ácido 2-metilpropanoico", "opciones": ["ácido 2-metilpropanoico", "ácido 3-metilpropanoico", "ácido butanoico"] }
+      ],
+      "pista": "C1 es el -COOH, por tanto el metil está en C2 → ácido 2-metilpropanoico."
+    },
+    {
+      "id": "f14-05", "tipo": "organico", "formula": "HOOC-COOH",
+      "grupoPrincipal": "Ácido dicarboxílico (2 C)",
+      "nombres": { "iupac": "ácido etanodioico", "tradicional": "ácido oxálico" },
+      "nombreObjetivo": "ácido etanodioico",
+      "pasos": [
+        { "pregunta": "Sufijo con 2 grupos -COOH", "objetivo": "-dioico", "opciones": ["-dioico", "-oico", "-diona"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "ácido etanodioico", "opciones": ["ácido etanodioico", "ácido metanodioico", "ácido propanodioico"] }
+      ],
+      "pista": "Dos carbonos, ambos carboxílicos → ácido etanodioico (ácido oxálico)."
+    },
+    {
+      "id": "f14-06", "tipo": "organico", "formula": "CH3-CH=CH-COOH",
+      "grupoPrincipal": "Ácido insaturado (4 C)",
+      "nombres": { "iupac": "ácido but-2-enoico" },
+      "nombreObjetivo": "ácido but-2-enoico",
+      "pasos": [
+        { "pregunta": "Localizador del doble enlace contando desde -COOH (C1)", "objetivo": "C2 → -2-enoico", "opciones": ["C2 → -2-enoico", "C3 → -3-enoico", "C1 → -1-enoico"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "ácido but-2-enoico", "opciones": ["ácido but-2-enoico", "ácido 2-butenoico", "ácido but-3-enoico"], "trampa": "ácido 2-butenoico" }
+      ],
+      "pista": "4 C, C1 en -COOH → doble enlace en C2-C3: ácido but-2-enoico."
+    },
+    {
+      "id": "f14-07", "tipo": "organico", "formula": "C6H5-COOH",
+      "grupoPrincipal": "Ácido aromático",
+      "nombres": { "iupac": "ácido benzoico", "aceptado": "ácido bencenocarboxílico" },
+      "nombreObjetivo": "ácido benzoico",
+      "pasos": [
+        { "pregunta": "Grupo -COOH unido al anillo de benceno", "objetivo": "ácido benzoico", "opciones": ["ácido benzoico", "benzaldehído", "fenol"] },
+        { "pregunta": "Nombre IUPAC retenido", "objetivo": "ácido benzoico", "opciones": ["ácido benzoico", "ácido fénico", "ácido ciclohexanoico"] }
+      ],
+      "pista": "Benceno + -COOH → ácido benzoico (muy usado como conservante)."
+    },
+    {
+      "id": "f14-08", "tipo": "organico", "formula": "H-COO-CH3",
+      "grupoPrincipal": "Éster (1 + 1 C)",
+      "nombres": { "iupac": "metanoato de metilo", "tradicional": "formiato de metilo" },
+      "nombreObjetivo": "metanoato de metilo",
+      "pasos": [
+        { "pregunta": "Parte derivada del ácido (H-COO-)", "objetivo": "1 C → metanoato", "opciones": ["1 C → metanoato", "2 C → etanoato", "metil"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "metanoato de metilo", "opciones": ["metanoato de metilo", "etanoato de metilo", "metanoato de etilo"] }
+      ],
+      "pista": "H-COO- (1 C = metanoato) unido a -CH₃ (metilo) → metanoato de metilo."
+    },
+    {
+      "id": "f14-09", "tipo": "organico", "formula": "CH3-COO-CH3",
+      "grupoPrincipal": "Éster (2 + 1 C)",
+      "nombres": { "iupac": "etanoato de metilo", "tradicional": "acetato de metilo" },
+      "nombreObjetivo": "etanoato de metilo",
+      "pasos": [
+        { "pregunta": "¿Cuál parte acaba en «-oato»?", "objetivo": "CH3-COO- (2 C, lleva el C=O)", "opciones": ["CH3-COO- (2 C, lleva el C=O)", "-O-CH3 (1 C)", "Ambas en -ilo"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "etanoato de metilo", "opciones": ["etanoato de metilo", "metanoato de etilo", "propanoato de metilo"], "trampa": "metanoato de etilo" }
+      ],
+      "pista": "¡Regla de oro! El lado del C=O acaba en -oato (CH₃-COO- = etanoato) + de metilo."
+    },
+    {
+      "id": "f14-10", "tipo": "organico", "formula": "CH3-COO-CH2-CH3",
+      "grupoPrincipal": "Éster (2 + 2 C)",
+      "nombres": { "iupac": "etanoato de etilo", "tradicional": "acetato de etilo" },
+      "nombreObjetivo": "etanoato de etilo",
+      "pasos": [
+        { "pregunta": "Alcohol de procedencia (-O-CH2-CH3)", "objetivo": "etilo (2 C)", "opciones": ["etilo (2 C)", "metilo (1 C)", "propilo (3 C)"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "etanoato de etilo", "opciones": ["etanoato de etilo", "etanoato de metilo", "butanoato"] }
+      ],
+      "pista": "2 C con el carbonilo (etanoato) + 2 C tras el oxígeno (de etilo) → etanoato de etilo."
+    },
+    {
+      "id": "f14-11", "tipo": "organico", "formula": "CH3-CH2-COO-CH3",
+      "grupoPrincipal": "Éster (3 + 1 C)",
+      "nombres": { "iupac": "propanoato de metilo" },
+      "nombreObjetivo": "propanoato de metilo",
+      "pasos": [
+        { "pregunta": "Cadena que lleva el grupo C=O", "objetivo": "CH3-CH2-COO- (3 C → propanoato)", "opciones": ["CH3-CH2-COO- (3 C → propanoato)", "-CH3 (1 C → metanoato)", "4 C → butanoato"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "propanoato de metilo", "opciones": ["propanoato de metilo", "metanoato de propilo", "etanoato de etilo"], "trampa": "metanoato de propilo" }
+      ],
+      "pista": "3 carbonos del lado ácido (propanoato) y 1 del lado alcohol (de metilo) → propanoato de metilo."
+    },
+    {
+      "id": "f14-12", "tipo": "organico", "formula": "CH3-COO-C6H5",
+      "grupoPrincipal": "Éster aromático",
+      "nombres": { "iupac": "etanoato de fenilo", "tradicional": "acetato de fenilo" },
+      "nombreObjetivo": "etanoato de fenilo",
+      "pasos": [
+        { "pregunta": "Radical C6H5- unido al oxígeno del éster", "objetivo": "de fenilo", "opciones": ["de fenilo", "de bencilo", "benzoato"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "etanoato de fenilo", "opciones": ["etanoato de fenilo", "benzoato de metilo", "fenol"] }
+      ],
+      "pista": "El C=O va en el CH₃-COO- (etanoato) y el anillo C₆H₅- es el radical «de fenilo»."
+    }
+  ]
+}

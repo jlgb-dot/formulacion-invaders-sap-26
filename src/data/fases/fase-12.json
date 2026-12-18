@@ -1,0 +1,148 @@
+{
+  "id": 12,
+  "bloque": "organica",
+  "titulo": "Oxigenados I",
+  "subtitulo": "Alcoholes, fenol y éteres",
+  "mecanica": "organica",
+  "intro": "Entra el oxígeno en juego. En los alcoholes (-OH), el grupo manda sobre dobles/triples enlaces y termina en «-ol» con su localizador pegado (propan-2-ol). Si el oxígeno hace de puente (-O-) entre dos cadenas, es un éter: cadena corta acabada en «-oxi-» + cadena larga.",
+  "gruposProtagonistas": [1, 14, 16],
+  "pildoras": [
+    { "titulo": "Alcohol (-OH) → -ol", "texto": "Sufijo -ol con localizador IUPAC 2005 pegado: «propan-2-ol» (manda sobre = y ≡)." },
+    { "titulo": "Éter (-O- puente)", "texto": "Nomenclatura IUPAC: cadena corta + «-oxi-» + cadena principal (metoxietano). Tradicional: orden alfabético + éter." },
+    { "titulo": "Polialcoholes", "texto": "Con 2 o 3 grupos -OH añade «o» a la cadena: etano-1,2-diol, propano-1,2,3-triol (glicerina)." }
+  ],
+  "compuestos": [
+    {
+      "id": "f12-01", "tipo": "organico", "formula": "CH3-OH",
+      "grupoPrincipal": "Alcohol (1 C)",
+      "nombres": { "iupac": "metanol", "tradicional": "alcohol metílico" },
+      "nombreObjetivo": "metanol",
+      "pasos": [
+        { "pregunta": "Grupo funcional -OH sobre 1 carbono", "objetivo": "Alcohol → sufijo -ol", "opciones": ["Alcohol → sufijo -ol", "Éter → -oxi-", "Aldehído → -al"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "metanol", "opciones": ["metanol", "metanal", "metoximetano"] }
+      ],
+      "pista": "Metano con un grupo hidroxilo (-OH) → metanol."
+    },
+    {
+      "id": "f12-02", "tipo": "organico", "formula": "CH3-CH2-OH",
+      "grupoPrincipal": "Alcohol (2 C)",
+      "nombres": { "iupac": "etanol", "tradicional": "alcohol etílico" },
+      "nombreObjetivo": "etanol",
+      "pasos": [
+        { "pregunta": "¿Lleva localizador el etanol?", "objetivo": "No (ambos C son equivalentes)", "opciones": ["No (ambos C son equivalentes)", "Sí: etan-1-ol", "Sí: etan-2-ol"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "etanol", "opciones": ["etanol", "etanal", "etan-2-ol"] }
+      ],
+      "pista": "2 carbonos con un grupo -OH → etanol."
+    },
+    {
+      "id": "f12-03", "tipo": "organico", "formula": "CH3-CH2-CH2-OH",
+      "grupoPrincipal": "Alcohol primario (3 C)",
+      "nombres": { "iupac": "propan-1-ol" },
+      "nombreObjetivo": "propan-1-ol",
+      "pasos": [
+        { "pregunta": "Posición del localizador IUPAC 2005", "objetivo": "propan-1-ol", "opciones": ["propan-1-ol", "1-propanol", "propan-3-ol"], "trampa": "1-propanol" },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "propan-1-ol", "opciones": ["propan-1-ol", "1-propanol", "propan-2-ol"], "trampa": "1-propanol" }
+      ],
+      "pista": "Como hay dos isómeros posibles (1 y 2), ponemos el número pegado al sufijo: propan-1-ol."
+    },
+    {
+      "id": "f12-04", "tipo": "organico", "formula": "CH3-CH(OH)-CH3",
+      "grupoPrincipal": "Alcohol secundario (3 C)",
+      "nombres": { "iupac": "propan-2-ol", "tradicional": "alcohol isopropílico" },
+      "nombreObjetivo": "propan-2-ol",
+      "pasos": [
+        { "pregunta": "Carbono al que se une el -OH", "objetivo": "C2 (centro)", "opciones": ["C2 (centro)", "C1 (extremo)", "C3"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "propan-2-ol", "opciones": ["propan-2-ol", "2-propanol", "propanona"], "trampa": "2-propanol" }
+      ],
+      "pista": "Grupo -OH en el carbono central de 3 C → propan-2-ol (no «2-propanol»)."
+    },
+    {
+      "id": "f12-05", "tipo": "organico", "formula": "CH2(OH)-CH2(OH)",
+      "grupoPrincipal": "Diol (2 C)",
+      "nombres": { "iupac": "etano-1,2-diol", "tradicional": "etilenglicol" },
+      "nombreObjetivo": "etano-1,2-diol",
+      "pasos": [
+        { "pregunta": "Sufijo con 2 grupos -OH en C1 y C2", "objetivo": "-1,2-diol", "opciones": ["-1,2-diol", "-1,2-ol", "-dial"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "etano-1,2-diol", "opciones": ["etano-1,2-diol", "etan-1,2-diol", "etanol"] }
+      ],
+      "pista": "Se conserva la «o» de etano delante de «diol» → etano-1,2-diol."
+    },
+    {
+      "id": "f12-06", "tipo": "organico", "formula": "CH2(OH)-CH(OH)-CH2(OH)",
+      "grupoPrincipal": "Triol (3 C)",
+      "nombres": { "iupac": "propano-1,2,3-triol", "aceptado": "glicerol / glicerina" },
+      "nombreObjetivo": "propano-1,2,3-triol",
+      "pasos": [
+        { "pregunta": "Número de grupos -OH en la glicerina", "objetivo": "3 (-1,2,3-triol)", "opciones": ["3 (-1,2,3-triol)", "2 (-1,3-diol)", "1 (-ol)"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "propano-1,2,3-triol", "opciones": ["propano-1,2,3-triol", "propan-1,2,3-triol", "1,2,3-propanotriol"] }
+      ],
+      "pista": "Un -OH en cada uno de los 3 carbonos → propano-1,2,3-triol (glicerol)."
+    },
+    {
+      "id": "f12-07", "tipo": "organico", "formula": "C6H5-OH",
+      "grupoPrincipal": "Alcohol aromático (Fenol)",
+      "nombres": { "iupac": "fenol", "aceptado": "bencenol" },
+      "nombreObjetivo": "fenol",
+      "pasos": [
+        { "pregunta": "Grupo -OH unido directamente al benceno", "objetivo": "fenol", "opciones": ["fenol", "ciclohexanol", "alcohol bencílico"] },
+        { "pregunta": "Nombre IUPAC aceptado PAU", "objetivo": "fenol", "opciones": ["fenol", "hidroxibenceno", "feniléter"] }
+      ],
+      "pista": "El benceno con un -OH directo recibe el nombre retenido «fenol»."
+    },
+    {
+      "id": "f12-08", "tipo": "organico", "formula": "CH2=CH-CH2-OH",
+      "grupoPrincipal": "Alcohol insaturado",
+      "nombres": { "iupac": "prop-2-en-1-ol" },
+      "nombreObjetivo": "prop-2-en-1-ol",
+      "pasos": [
+        { "pregunta": "¿Quién tiene prioridad para recibir el C1?", "objetivo": "El grupo -OH (alcohol > doble enlace)", "opciones": ["El grupo -OH (alcohol > doble enlace)", "El doble enlace C=C", "El extremo izquierdo"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "prop-2-en-1-ol", "opciones": ["prop-2-en-1-ol", "prop-1-en-3-ol", "3-hidroxiprop-1-eno"], "trampa": "prop-1-en-3-ol" }
+      ],
+      "pista": "El -OH manda sobre =: C1 en el carbono del -OH, doble enlace en C2 → prop-2-en-1-ol."
+    },
+    {
+      "id": "f12-09", "tipo": "organico", "formula": "CH3-O-CH3",
+      "grupoPrincipal": "Éter simétrico",
+      "nombres": { "iupac": "metoximetano", "tradicional": "dimetil éter" },
+      "nombreObjetivo": "metoximetano",
+      "pasos": [
+        { "pregunta": "Función con oxígeno puente (-O-)", "objetivo": "Éter → prefijo -oxi-", "opciones": ["Éter → prefijo -oxi-", "Alcohol → -ol", "Cetona → -ona"] },
+        { "pregunta": "Nombre sistemático IUPAC", "objetivo": "metoximetano", "opciones": ["metoximetano", "etoximetano", "metanol"] }
+      ],
+      "pista": "Un radical metoxi (CH₃-O-) unido a un metano → metoximetano (dimetil éter)."
+    },
+    {
+      "id": "f12-10", "tipo": "organico", "formula": "CH3-O-CH2-CH3",
+      "grupoPrincipal": "Éter asimétrico",
+      "nombres": { "iupac": "metoxietano", "tradicional": "etil metil éter" },
+      "nombreObjetivo": "metoxietano",
+      "pasos": [
+        { "pregunta": "¿Cuál actúa como cadena principal (-ano)?", "objetivo": "La más larga: etano (2 C)", "opciones": ["La más larga: etano (2 C)", "La más corta: metano (1 C)", "Ambas con -oxi-"] },
+        { "pregunta": "Nombre sistemático IUPAC", "objetivo": "metoxietano", "opciones": ["metoxietano", "etoximetano", "propoxietano"], "trampa": "etoximetano" }
+      ],
+      "pista": "La cadena corta lleva el oxígeno (metoxi-) y la larga es la principal (etano) → metoxietano."
+    },
+    {
+      "id": "f12-11", "tipo": "organico", "formula": "CH3-CH2-O-CH2-CH3",
+      "grupoPrincipal": "Éter simétrico (4 C)",
+      "nombres": { "iupac": "etoxietano", "tradicional": "dietil éter" },
+      "nombreObjetivo": "etoxietano",
+      "pasos": [
+        { "pregunta": "Grupos a ambos lados del oxígeno", "objetivo": "etoxi- (2 C) + etano (2 C)", "opciones": ["etoxi- (2 C) + etano (2 C)", "metoxi- + propano", "butano-1-ol"] },
+        { "pregunta": "Nombre sistemático IUPAC", "objetivo": "etoxietano", "opciones": ["etoxietano", "metoxietano", "etiléter"] }
+      ],
+      "pista": "Dos cadenas de 2 C unidas por -O- → etoxietano (clásico dietil éter)."
+    },
+    {
+      "id": "f12-12", "tipo": "organico", "formula": "C6H5-O-CH3",
+      "grupoPrincipal": "Éter aromático",
+      "nombres": { "iupac": "metoxibenceno", "aceptado": "anisol / fenil metil éter" },
+      "nombreObjetivo": "metoxibenceno",
+      "pasos": [
+        { "pregunta": "Grupo corto con el oxígeno puente", "objetivo": "metoxi- (CH3-O-)", "opciones": ["metoxi- (CH3-O-)", "fenoxi-", "hidroxi-"] },
+        { "pregunta": "Nombre sistemático IUPAC", "objetivo": "metoxibenceno", "opciones": ["metoxibenceno", "fenoximetano", "metilfenol"] }
+      ],
+      "pista": "El anillo de benceno es la cadena principal y -O-CH₃ es el sustituyente metoxi → metoxibenceno."
+    }
+  ]
+}

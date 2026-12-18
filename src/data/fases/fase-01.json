@@ -1,0 +1,105 @@
+{
+  "id": 1,
+  "bloque": "inorganica",
+  "titulo": "Hidruros y haluros de hidrógeno",
+  "subtitulo": "Metálicos, progenitores y disoluciones acuosas (ac)",
+  "mecanica": "ionizacion",
+  "intro": "El hidrógeno es un agente doble: frente a un METAL gana un electrón y se convierte en hidruro (H⁻); frente a los NO METALES cede su electrón y actúa con +1. En los compuestos covalentes no hay iones de verdad: ajustarás el NÚMERO DE OXIDACIÓN de cada átomo. ¡Ojo con las disoluciones acuosas (ac)!",
+  "gruposProtagonistas": [1, 2, 13, 14, 15, 16, 17],
+  "pildoras": [
+    { "titulo": "¿Dónde va el H?", "texto": "Con un metal, el H va a la derecha y actúa con −1: hidruro (NaH). Con no metales de los grupos 16 y 17 va a la izquierda con +1: HCl, H₂S." },
+    { "titulo": "Disolución acuosa (ac)", "texto": "«En el agua, el -uro se vuelve -hídrico»: HCl(ac) → ácido clorhídrico; H₂S(ac) → ácido sulfhídrico." },
+    { "titulo": "Progenitores (memorizar)", "texto": "NH₃ amoniaco / azano · CH₄ metano · PH₃ fosfano · AsH₃ arsano · SiH₄ silano." },
+    { "titulo": "IUPAC 2005", "texto": "«Fosfina», «arsina» y «estibina» son nombres obsoletos. En la PAU: fosfano, arsano, estibano." },
+    { "titulo": "Truco del n.º de oxidación", "texto": "En un compuesto neutro la suma de números de oxidación es 0: en CH₄, C + 4·(+1) = 0 → C = −4." }
+  ],
+  "compuestos": [
+    {
+      "id": "f1-01", "formula": "NaH", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "Na", "no": 1, "n": 1 }, { "el": "H", "no": -1, "n": 1 } ],
+      "nombres": { "composicion": "hidruro de sodio", "stock": "hidruro de sodio", "tradicional": "hidruro sódico" },
+      "tradicionalEnDesuso": true,
+      "pista": "Con un metal el H actúa con −1: apórtale 1 e⁻ para formar el anión hidruro (H⁻)."
+    },
+    {
+      "id": "f1-02", "formula": "CaH2", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "Ca", "no": 2, "n": 1 }, { "el": "H", "no": -1, "n": 2 } ],
+      "nombres": { "composicion": "dihidruro de calcio", "stock": "hidruro de calcio", "tradicional": "hidruro cálcico" },
+      "tradicionalEnDesuso": true,
+      "pista": "Ca²⁺ (grupo 2) y dos H⁻. El calcio solo tiene una valencia: no lleva número romano."
+    },
+    {
+      "id": "f1-03", "formula": "AlH3", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "Al", "no": 3, "n": 1 }, { "el": "H", "no": -1, "n": 3 } ],
+      "nombres": { "composicion": "trihidruro de aluminio", "stock": "hidruro de aluminio", "progenitor": "alumano", "tradicional": "hidruro alumínico" },
+      "tradicionalEnDesuso": true,
+      "pista": "Al³⁺ (grupo 13) con tres H⁻. IUPAC también lo admite como hidruro progenitor: alumano."
+    },
+    {
+      "id": "f1-04", "formula": "FeH2", "tipoEnlace": "ionico", "modo": "casas",
+      "atomos": [ { "el": "Fe", "no": 2, "n": 1 }, { "el": "H", "no": -1, "n": 2 } ],
+      "nombres": { "composicion": "dihidruro de hierro", "stock": "hidruro de hierro(II)", "tradicional": "hidruro ferroso" },
+      "tradicionalEnDesuso": true,
+      "pista": "Dos H⁻ → el hierro actúa con +2: hidruro de hierro(II)."
+    },
+    {
+      "id": "f1-05", "formula": "PbH4", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "Pb", "no": 4, "n": 1 }, { "el": "H", "no": -1, "n": 4 } ],
+      "nombres": { "composicion": "tetrahidruro de plomo", "stock": "hidruro de plomo(IV)", "progenitor": "plumbano", "tradicional": "hidruro plúmbico" },
+      "tradicionalEnDesuso": true,
+      "pista": "Cuatro H⁻ → Pb con +4. Es el hidruro progenitor del grupo 14: plumbano."
+    },
+    {
+      "id": "f1-06", "formula": "CH4", "tipoEnlace": "covalente",
+      "atomos": [ { "el": "C", "no": -4, "n": 1 }, { "el": "H", "no": 1, "n": 4 } ],
+      "nombres": { "composicion": "tetrahidruro de carbono", "progenitor": "metano" },
+      "pista": "El C (grupo 14) es más electronegativo que el H: C con −4 y cada H con +1. Es el padre de la orgánica: metano."
+    },
+    {
+      "id": "f1-07", "formula": "NH3", "tipoEnlace": "covalente",
+      "atomos": [ { "el": "N", "no": -3, "n": 1 }, { "el": "H", "no": 1, "n": 3 } ],
+      "nombres": { "composicion": "trihidruro de nitrógeno", "progenitor": "azano", "aceptado": "amoniaco" },
+      "nombreObjetivo": "amoniaco (azano)",
+      "pista": "N (grupo 15) con −3 y tres H con +1. Nombre aceptado: amoniaco; progenitor: azano."
+    },
+    {
+      "id": "f1-08", "formula": "PH3", "tipoEnlace": "covalente", "modo": "casas",
+      "atomos": [ { "el": "P", "no": -3, "n": 1 }, { "el": "H", "no": 1, "n": 3 } ],
+      "nombres": { "composicion": "trihidruro de fósforo", "progenitor": "fosfano" },
+      "nota": "«Fosfina» es un nombre obsoleto: la IUPAC 2005 recomienda fosfano.",
+      "pista": "Igual que el amoniaco: P con −3 y tres H con +1 → fosfano."
+    },
+    {
+      "id": "f1-09", "formula": "HF", "tipoEnlace": "covalente",
+      "atomos": [ { "el": "H", "no": 1, "n": 1 }, { "el": "F", "no": -1, "n": 1 } ],
+      "nombres": { "composicion": "fluoruro de hidrógeno", "progenitor": "fluorano", "acuosa": "ácido fluorhídrico" },
+      "formulaAcuosa": "HF(ac)",
+      "nombreObjetivo": "fluoruro de hidrógeno",
+      "pista": "Halógeno (grupo 17) con −1 y H con +1. Se nombra «-uro de hidrógeno»."
+    },
+    {
+      "id": "f1-10", "formula": "HCl", "tipoEnlace": "covalente",
+      "atomos": [ { "el": "H", "no": 1, "n": 1 }, { "el": "Cl", "no": -1, "n": 1 } ],
+      "nombres": { "composicion": "cloruro de hidrógeno", "progenitor": "clorano", "acuosa": "ácido clorhídrico" },
+      "formulaAcuosa": "HCl(ac)",
+      "objetivoAcuoso": true,
+      "pista": "HCl(ac): en agua, «-uro» → «ácido …-hídrico». Cl con −1, H con +1."
+    },
+    {
+      "id": "f1-11", "formula": "HBr", "tipoEnlace": "covalente",
+      "atomos": [ { "el": "H", "no": 1, "n": 1 }, { "el": "Br", "no": -1, "n": 1 } ],
+      "nombres": { "composicion": "bromuro de hidrógeno", "progenitor": "bromano", "acuosa": "ácido bromhídrico" },
+      "formulaAcuosa": "HBr(ac)",
+      "nombreObjetivo": "bromuro de hidrógeno",
+      "pista": "Gas: bromuro de hidrógeno. En agua sería ácido bromhídrico."
+    },
+    {
+      "id": "f1-12", "formula": "H2S", "tipoEnlace": "covalente", "modo": "casas",
+      "atomos": [ { "el": "H", "no": 1, "n": 2 }, { "el": "S", "no": -2, "n": 1 } ],
+      "nombres": { "composicion": "sulfuro de dihidrógeno", "aceptado": "sulfuro de hidrógeno", "progenitor": "sulfano", "acuosa": "ácido sulfhídrico" },
+      "formulaAcuosa": "H2S(ac)",
+      "objetivoAcuoso": true,
+      "pista": "S (grupo 16) con −2 y dos H con +1. En agua: ácido sulfhídrico."
+    }
+  ]
+}

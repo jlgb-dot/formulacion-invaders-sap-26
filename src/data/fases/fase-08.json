@@ -1,0 +1,148 @@
+{
+  "id": 8,
+  "bloque": "organica",
+  "titulo": "Alcanos",
+  "subtitulo": "Cadena principal, localizadores y orden alfabético",
+  "mecanica": "organica",
+  "intro": "Bienvenido a la Química del Carbono. Recuerda los 4 primeros prefijos: Me-Et-Prop-But (1, 2, 3, 4 carbonos). Busca siempre la cadena más larga, numera dando los localizadores más bajos y ordena los radicales alfabéticamente (sin contar di-, tri-).",
+  "gruposProtagonistas": [1, 14],
+  "pildoras": [
+    { "titulo": "Me-Et-Prop-But", "texto": "1 C = Met-, 2 C = Et-, 3 C = Prop-, 4 C = But-. Desde 5 como polígonos: Pent-, Hex-, Hept-, Oct-." },
+    { "titulo": "Orden alfabético", "texto": "Los sustituyentes se nombran por orden alfabético (etil antes que metil) ignorando di-, tri-, tetra-." },
+    { "titulo": "Localizadores mínimos", "texto": "Numera la cadena más larga por el extremo que dé la combinación más baja al primer sustituyente." }
+  ],
+  "compuestos": [
+    {
+      "id": "f8-01", "tipo": "organico", "formula": "CH4",
+      "grupoPrincipal": "Alcano lineal (1 C)",
+      "nombres": { "iupac": "metano" },
+      "nombreObjetivo": "metano",
+      "pasos": [
+        { "pregunta": "Prefijo para 1 átomo de carbono", "objetivo": "met- (1 C)", "opciones": ["met- (1 C)", "et- (2 C)", "prop- (3 C)"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "metano", "opciones": ["metano", "etano", "meteno"] }
+      ],
+      "pista": "1 carbono con enlaces simples → Me-Et-Prop-But → metano."
+    },
+    {
+      "id": "f8-02", "tipo": "organico", "formula": "CH3-CH3",
+      "grupoPrincipal": "Alcano lineal (2 C)",
+      "nombres": { "iupac": "etano" },
+      "nombreObjetivo": "etano",
+      "pasos": [
+        { "pregunta": "Prefijo para 2 carbonos", "objetivo": "et- (2 C)", "opciones": ["et- (2 C)", "met- (1 C)", "but- (4 C)"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "etano", "opciones": ["etano", "metano", "propano"] }
+      ],
+      "pista": "2 carbonos unidos por enlace simple → etano."
+    },
+    {
+      "id": "f8-03", "tipo": "organico", "formula": "CH3-CH2-CH3",
+      "grupoPrincipal": "Alcano lineal (3 C)",
+      "nombres": { "iupac": "propano" },
+      "nombreObjetivo": "propano",
+      "pasos": [
+        { "pregunta": "Prefijo para 3 carbonos", "objetivo": "prop- (3 C)", "opciones": ["prop- (3 C)", "but- (4 C)", "pent- (5 C)"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "propano", "opciones": ["propano", "butano", "propeno"] }
+      ],
+      "pista": "3 carbonos sin insaturaciones → propano."
+    },
+    {
+      "id": "f8-04", "tipo": "organico", "formula": "CH3-CH2-CH2-CH3",
+      "grupoPrincipal": "Alcano lineal (4 C)",
+      "nombres": { "iupac": "butano" },
+      "nombreObjetivo": "butano",
+      "pasos": [
+        { "pregunta": "Prefijo para 4 carbonos", "objetivo": "but- (4 C)", "opciones": ["but- (4 C)", "prop- (3 C)", "pent- (5 C)"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "butano", "opciones": ["butano", "pentano", "metilpropano"] }
+      ],
+      "pista": "Me-Et-Prop-But → 4 carbonos en cadena lineal = butano."
+    },
+    {
+      "id": "f8-05", "tipo": "organico", "formula": "CH3-CH(CH3)-CH3",
+      "grupoPrincipal": "Alcano ramificado",
+      "nombres": { "iupac": "metilpropano", "aceptado": "2-metilpropano", "tradicional": "isobutano" },
+      "nombreObjetivo": "metilpropano",
+      "pasos": [
+        { "pregunta": "Cadena principal más larga", "objetivo": "propano (3 C)", "opciones": ["propano (3 C)", "butano (4 C)", "etano (2 C)"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "metilpropano", "opciones": ["metilpropano", "butano", "etilmetano"] }
+      ],
+      "pista": "Cadena de 3 C con un -CH3 en el centro (única posición posible) → metilpropano."
+    },
+    {
+      "id": "f8-06", "tipo": "organico", "formula": "CH3-CH(CH3)-CH2-CH3",
+      "grupoPrincipal": "Alcano ramificado",
+      "nombres": { "iupac": "2-metilbutano", "tradicional": "isopentano" },
+      "nombreObjetivo": "2-metilbutano",
+      "pasos": [
+        { "pregunta": "Localizador mínimo para el metil", "objetivo": "C2 (desde izquierda)", "opciones": ["C2 (desde izquierda)", "C3 (desde derecha)", "C1 (extremo)"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "2-metilbutano", "opciones": ["2-metilbutano", "3-metilbutano", "pentano"], "trampa": "3-metilbutano" }
+      ],
+      "pista": "Cadena de 4 C (butano). Numerando desde la izquierda el -CH3 cae en C2 < C3."
+    },
+    {
+      "id": "f8-07", "tipo": "organico", "formula": "CH3-C(CH3)2-CH3",
+      "grupoPrincipal": "Alcano ramificado",
+      "nombres": { "iupac": "2,2-dimetilpropano", "aceptado": "dimetilpropano", "tradicional": "neopentano" },
+      "nombreObjetivo": "2,2-dimetilpropano",
+      "pasos": [
+        { "pregunta": "Prefijo por tener dos -CH3 iguales", "objetivo": "2,2-dimetil-", "opciones": ["2,2-dimetil-", "2-etil-", "2-metil-"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "2,2-dimetilpropano", "opciones": ["2,2-dimetilpropano", "2-etilpropano", "pentano"] }
+      ],
+      "pista": "Cadena principal de 3 C (propano) con dos radicales metil en C2 → 2,2-dimetilpropano."
+    },
+    {
+      "id": "f8-08", "tipo": "organico", "formula": "CH3-CH2-CH(CH3)-CH2-CH3",
+      "grupoPrincipal": "Alcano ramificado",
+      "nombres": { "iupac": "3-metilpentano" },
+      "nombreObjetivo": "3-metilpentano",
+      "pasos": [
+        { "pregunta": "Cadena principal más larga", "objetivo": "pentano (5 C)", "opciones": ["pentano (5 C)", "butano (4 C)", "hexano (6 C)"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "3-metilpentano", "opciones": ["3-metilpentano", "2-metilpentano", "2-etilbutano"] }
+      ],
+      "pista": "5 C seguidos y un -CH3 en el carbono central (C3) → 3-metilpentano."
+    },
+    {
+      "id": "f8-09", "tipo": "organico", "formula": "CH3-CH(CH3)-CH(CH3)-CH3",
+      "grupoPrincipal": "Alcano ramificado",
+      "nombres": { "iupac": "2,3-dimetilbutano" },
+      "nombreObjetivo": "2,3-dimetilbutano",
+      "pasos": [
+        { "pregunta": "Cadena principal y radicales", "objetivo": "butano + 2 metiles", "opciones": ["butano + 2 metiles", "hexano lineal", "propano + etil"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "2,3-dimetilbutano", "opciones": ["2,3-dimetilbutano", "1,2-dimetilbutano", "2-etilbutano"] }
+      ],
+      "pista": "Cadena más larga: 4 C. Dos grupos metil en posiciones 2 y 3 → 2,3-dimetilbutano."
+    },
+    {
+      "id": "f8-10", "tipo": "organico", "formula": "CH3-CH(CH3)-CH(CH2-CH3)-CH2-CH3",
+      "grupoPrincipal": "Alcano polirramificado",
+      "nombres": { "iupac": "3-etil-2-metilpentano" },
+      "nombreObjetivo": "3-etil-2-metilpentano",
+      "pasos": [
+        { "pregunta": "Orden alfabético de radicales", "objetivo": "etil antes que metil", "opciones": ["etil antes que metil", "metil antes que etil", "por localizador 2 antes que 3"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "3-etil-2-metilpentano", "opciones": ["3-etil-2-metilpentano", "2-metil-3-etilpentano", "3-etil-4-metilpentano"], "trampa": "2-metil-3-etilpentano" }
+      ],
+      "pista": "Numerando para lograr 2,3 (< 3,4), escribimos primero «3-etil-» y luego «2-metil-» por orden alfabético."
+    },
+    {
+      "id": "f8-11", "tipo": "organico", "formula": "CH3-CH(CH3)-CH2-CH(CH2-CH3)-CH2-CH3",
+      "grupoPrincipal": "Alcano polirramificado",
+      "nombres": { "iupac": "4-etil-2-metilhexano" },
+      "nombreObjetivo": "4-etil-2-metilhexano",
+      "pasos": [
+        { "pregunta": "Localizadores más bajos posibles", "objetivo": "2 y 4 (desde izquierda)", "opciones": ["2 y 4 (desde izquierda)", "3 y 5 (desde derecha)", "1 y 3"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "4-etil-2-metilhexano", "opciones": ["4-etil-2-metilhexano", "3-etil-5-metilhexano", "2-metil-4-etilhexano"], "trampa": "3-etil-5-metilhexano" }
+      ],
+      "pista": "Cadena de 6 C (hexano). La serie 2,4 es menor que 3,5. Alfabético: 4-etil-2-metilhexano."
+    },
+    {
+      "id": "f8-12", "tipo": "organico", "formula": "CH3-CH2-C(CH3)2-CH(CH2-CH3)-CH2-CH2-CH3",
+      "grupoPrincipal": "Alcano polirramificado",
+      "nombres": { "iupac": "4-etil-3,3-dimetilheptano" },
+      "nombreObjetivo": "4-etil-3,3-dimetilheptano",
+      "pasos": [
+        { "pregunta": "¿Cuenta «di-» en el orden alfabético?", "objetivo": "No: «etil» va antes que «metil»", "opciones": ["No: «etil» va antes que «metil»", "Sí: «dimetil» va antes que «etil»", "Se ordenan por número"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "4-etil-3,3-dimetilheptano", "opciones": ["4-etil-3,3-dimetilheptano", "3,3-dimetil-4-etilheptano", "4-etil-5,5-dimetilheptano"], "trampa": "3,3-dimetil-4-etilheptano" }
+      ],
+      "pista": "Cadena de 7 C. Localizadores 3,3,4 (< 4,5,5). «di-» no alfabetiza: E (etil) antes que M (metil)."
+    }
+  ]
+}

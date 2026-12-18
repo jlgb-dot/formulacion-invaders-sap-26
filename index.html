@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VALENCIA INVADERS · Camino a la PAU</title>
+  <link rel="stylesheet" href="./src/css/estilos.css">
+</head>
+<body data-estado="cargando">
+  <main id="app">
+    <div id="marco">
+      <canvas id="juego" width="1280" height="720" aria-label="Valencia Invaders: Camino a la PAU"></canvas>
+      <div id="capa-ui" aria-live="polite"></div>
+
+      <div id="hud-flotante" class="hud-flotante oculto">
+        <button type="button" class="btn-mini btn-bonus-slot oculto" data-accion="bonus-slot" title="Tirada Bonus Tragaperras Química">🎰 Bonus ×10</button>
+        <button type="button" class="btn-mini" data-accion="pista" title="Mostrar/ocultar pista (H)">💡 Pista</button>
+        <button type="button" class="btn-mini" data-accion="pausa" title="Pausa (Esc / P)">⏸ Pausa</button>
+        <button type="button" class="btn-mini" data-accion="visor" title="Mover visor arriba/abajo (V)">⇅ Visor</button>
+        <button type="button" class="btn-mini" data-accion="audio" title="Silenciar/activar sonido (M)">🔊 Audio</button>
+      </div>
+
+      <div id="aviso-servidor" class="aviso-servidor oculto">
+        <div class="tarjeta-aviso">
+          <h2>⚛️ Abre el juego con el servidor local</h2>
+          <p>Este proyecto usa módulos ES6 y archivos JSON curriculares, que el navegador bloquea si se abren directamente con <code>file://</code>.</p>
+          <p>Haz doble clic en <strong><code>jugar.bat</code></strong> (o ejecuta <code>.\jugar.ps1</code> en PowerShell) para abrirlo automáticamente en <code>http://127.0.0.1:8080/</code>.</p>
+        </div>
+      </div>
+
+      <pre id="selftest-report" class="oculto" aria-hidden="true"></pre>
+    </div>
+  </main>
+
+  <noscript>
+    <p style="color:#fff;text-align:center;font-family:sans-serif;padding:2rem;">
+      Necesitas activar JavaScript para jugar a Valencia Invaders: Camino a la PAU.
+    </p>
+  </noscript>
+  <script type="module" src="./src/js/main.js"></script>
+</body>
+</html>

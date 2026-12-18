@@ -1,0 +1,106 @@
+{
+  "id": 0,
+  "bloque": "inorganica",
+  "titulo": "Fundamentos",
+  "subtitulo": "Valencias, tabla periódica y las tres nomenclaturas",
+  "mecanica": "ionizacion",
+  "intro": "Cadete: los átomos de la Galaxia IUPAC han perdido el equilibrio. Arranca electrones (−e⁻) a los metales para convertirlos en CATIONES y aporta electrones (+e⁻) a los no metales para convertirlos en ANIONES. Cuando todos los iones del compuesto objetivo estén listos, el reactor los ensamblará y verás sus tres nombres.",
+  "gruposProtagonistas": [1, 2, 13, 14, 15, 16, 17],
+  "pildoras": [
+    { "titulo": "Catión vs. anión", "texto": "Ca+ión tiene una «t» que parece un «+»: PIERDE electrones. A-nión empieza por «A» de ADQUIERE electrones: queda negativo." },
+    { "titulo": "Grupo 1 (+1)", "texto": "«Hoy LiNa Kiere Robar Casas Francesas» → H, Li, Na, K, Rb, Cs, Fr. Todos actúan con +1 (el H también puede ser −1)." },
+    { "titulo": "Grupo 2 (+2)", "texto": "«Beata Margarita Casó al Señor Barón de Radio» → Be, Mg, Ca, Sr, Ba, Ra. Siempre +2." },
+    { "titulo": "Grupo 13 (+3)", "texto": "«Buenas Almas Ganan Inmensos Tesoros» → B, Al, Ga, In, Tl. El aluminio, siempre +3." },
+    { "titulo": "Grupo 17 (halógenos)", "texto": "«Fui Claro, Bromeé, Iodeé y Astaté». El F solo −1; Cl, Br, I (yodo): −1 y los impares +1, +3, +5, +7." },
+    { "titulo": "Regla del cruce", "texto": "Las cargas se cruzan en diagonal como subíndices y se simplifican si se puede: Al³⁺ + O²⁻ → Al₂O₃ ; Pb⁴⁺ + O²⁻ → Pb₂O₄ → PbO₂." },
+    { "titulo": "Las tres nomenclaturas", "texto": "Composición: prefijos (di-, tri-, tetra-…). Stock: número romano solo si el metal tiene varias valencias. Tradicional (-oso menor / -ico mayor): en desuso en binarios, pero sale en libros antiguos." }
+  ],
+  "compuestos": [
+    {
+      "id": "f0-01", "formula": "NaCl", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "Na", "no": 1, "n": 1 }, { "el": "Cl", "no": -1, "n": 1 } ],
+      "nombres": { "composicion": "cloruro de sodio", "stock": "cloruro de sodio", "tradicional": "cloruro sódico" },
+      "tradicionalEnDesuso": true,
+      "pista": "El Na (grupo 1) pierde 1 e⁻ → Na⁺; el Cl (grupo 17) gana 1 e⁻ → Cl⁻. Cargas 1:1 → NaCl."
+    },
+    {
+      "id": "f0-02", "formula": "MgO", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "Mg", "no": 2, "n": 1 }, { "el": "O", "no": -2, "n": 1 } ],
+      "nombres": { "composicion": "óxido de magnesio", "stock": "óxido de magnesio", "tradicional": "óxido magnésico" },
+      "alternativas": ["monóxido de magnesio"],
+      "tradicionalEnDesuso": true,
+      "pista": "Mg²⁺ y O²⁻: al cruzar sale Mg₂O₂, que se simplifica a MgO."
+    },
+    {
+      "id": "f0-03", "formula": "K2S", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "K", "no": 1, "n": 2 }, { "el": "S", "no": -2, "n": 1 } ],
+      "nombres": { "composicion": "sulfuro de dipotasio", "stock": "sulfuro de potasio", "tradicional": "sulfuro potásico" },
+      "tradicionalEnDesuso": true,
+      "pista": "K⁺ y S²⁻ (el azufre del grupo 16 gana 2 e⁻). Cruza las cargas → K₂S."
+    },
+    {
+      "id": "f0-04", "formula": "CaF2", "tipoEnlace": "ionico", "modo": "casas",
+      "atomos": [ { "el": "Ca", "no": 2, "n": 1 }, { "el": "F", "no": -1, "n": 2 } ],
+      "nombres": { "composicion": "difluoruro de calcio", "stock": "fluoruro de calcio", "tradicional": "fluoruro cálcico" },
+      "tradicionalEnDesuso": true,
+      "pista": "Ca²⁺ necesita dos F⁻ para quedar neutro: CaF₂."
+    },
+    {
+      "id": "f0-05", "formula": "Al2O3", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "Al", "no": 3, "n": 2 }, { "el": "O", "no": -2, "n": 3 } ],
+      "nombres": { "composicion": "trióxido de dialuminio", "stock": "óxido de aluminio", "tradicional": "óxido alumínico" },
+      "tradicionalEnDesuso": true,
+      "pista": "Al³⁺ y O²⁻ en diagonal: Al₂O₃ (2·(+3) + 3·(−2) = 0)."
+    },
+    {
+      "id": "f0-06", "formula": "Mg3N2", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "Mg", "no": 2, "n": 3 }, { "el": "N", "no": -3, "n": 2 } ],
+      "nombres": { "composicion": "dinitruro de trimagnesio", "stock": "nitruro de magnesio", "tradicional": "nitruro magnésico" },
+      "tradicionalEnDesuso": true,
+      "pista": "El N (grupo 15) gana 3 e⁻ → N³⁻ (nitruro). Mg²⁺ + N³⁻ → Mg₃N₂."
+    },
+    {
+      "id": "f0-07", "formula": "Cu2O", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "Cu", "no": 1, "n": 2 }, { "el": "O", "no": -2, "n": 1 } ],
+      "nombres": { "composicion": "óxido de dicobre", "stock": "óxido de cobre(I)", "tradicional": "óxido cuproso" },
+      "tradicionalEnDesuso": true,
+      "pista": "El Cu tiene dos valencias (+1, +2). Aquí usa la menor: Stock (I), tradicional -oso."
+    },
+    {
+      "id": "f0-08", "formula": "CuO", "tipoEnlace": "ionico", "modo": "casas",
+      "atomos": [ { "el": "Cu", "no": 2, "n": 1 }, { "el": "O", "no": -2, "n": 1 } ],
+      "nombres": { "composicion": "monóxido de cobre", "stock": "óxido de cobre(II)", "tradicional": "óxido cúprico" },
+      "alternativas": ["óxido de cobre"],
+      "tradicionalEnDesuso": true,
+      "pista": "Ahora el Cu usa su valencia mayor (+2): Stock (II), tradicional -ico. Cu₂O₂ → CuO."
+    },
+    {
+      "id": "f0-09", "formula": "FeCl2", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "Fe", "no": 2, "n": 1 }, { "el": "Cl", "no": -1, "n": 2 } ],
+      "nombres": { "composicion": "dicloruro de hierro", "stock": "cloruro de hierro(II)", "tradicional": "cloruro ferroso" },
+      "tradicionalEnDesuso": true,
+      "pista": "Fe: +2 y +3. Con +2 → hierro(II) o ferroso (-oso = la menor)."
+    },
+    {
+      "id": "f0-10", "formula": "FeCl3", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "Fe", "no": 3, "n": 1 }, { "el": "Cl", "no": -1, "n": 3 } ],
+      "nombres": { "composicion": "tricloruro de hierro", "stock": "cloruro de hierro(III)", "tradicional": "cloruro férrico" },
+      "tradicionalEnDesuso": true,
+      "pista": "Fe³⁺ necesita tres Cl⁻. Valencia mayor → hierro(III) o férrico."
+    },
+    {
+      "id": "f0-11", "formula": "PbO2", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "Pb", "no": 4, "n": 1 }, { "el": "O", "no": -2, "n": 2 } ],
+      "nombres": { "composicion": "dióxido de plomo", "stock": "óxido de plomo(IV)", "tradicional": "óxido plúmbico" },
+      "tradicionalEnDesuso": true,
+      "pista": "Pb⁴⁺ + O²⁻ → Pb₂O₄ → simplifica → PbO₂. ¡No es un peróxido! Aquí el O sigue con −2."
+    },
+    {
+      "id": "f0-12", "formula": "SnCl4", "tipoEnlace": "ionico", "modo": "casas",
+      "atomos": [ { "el": "Sn", "no": 4, "n": 1 }, { "el": "Cl", "no": -1, "n": 4 } ],
+      "nombres": { "composicion": "tetracloruro de estaño", "stock": "cloruro de estaño(IV)", "tradicional": "cloruro estánnico" },
+      "tradicionalEnDesuso": true,
+      "pista": "Sn: +2 y +4. Con +4 necesita cuatro Cl⁻ → estaño(IV) o estánnico."
+    }
+  ]
+}

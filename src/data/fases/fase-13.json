@@ -1,0 +1,148 @@
+{
+  "id": 13,
+  "bloque": "organica",
+  "titulo": "Oxigenados II",
+  "subtitulo": "Aldehídos y cetonas",
+  "mecanica": "organica",
+  "intro": "El grupo carbonilo (C=O) cambia según dónde se siente. «Al-de-hído, al final ha ido»: si va en el extremo (-CHO) es aldehído, siempre es C1, no lleva localizador y acaba en «-al». Si va en un carbono intermedio (-CO-) es cetona, acaba en «-ona» y sí lleva localizador cuando hace falta.",
+  "gruposProtagonistas": [1, 14, 16],
+  "pildoras": [
+    { "titulo": "Al-de-hído, al final ha ido", "texto": "El grupo -CHO siempre está en un extremo (C1): nunca pongas «-1-al» cuando es el grupo principal." },
+    { "titulo": "Cetona (-CO-) → -ona", "texto": "Va en carbonos interiores. De 5 C en adelante exige localizador IUPAC 2005: «pentan-2-ona»." },
+    { "titulo": "Prioridad Aldehído > Cetona", "texto": "El aldehído manda sobre cetonas, alcoholes y enlaces múltiples; una cetona manda sobre alcoholes y =/≡." }
+  ],
+  "compuestos": [
+    {
+      "id": "f13-01", "tipo": "organico", "formula": "H-CHO",
+      "grupoPrincipal": "Aldehído (1 C)",
+      "nombres": { "iupac": "metanal", "tradicional": "formaldehído" },
+      "nombreObjetivo": "metanal",
+      "pasos": [
+        { "pregunta": "Grupo -CHO con 1 solo carbono", "objetivo": "Aldehído → metanal", "opciones": ["Aldehído → metanal", "Alcohol → metanol", "Ácido → metanoico"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "metanal", "opciones": ["metanal", "metanol", "etanona"] }
+      ],
+      "pista": "El aldehído más pequeño (1 C) → metanal (comercialmente formaldehído o formol)."
+    },
+    {
+      "id": "f13-02", "tipo": "organico", "formula": "CH3-CHO",
+      "grupoPrincipal": "Aldehído (2 C)",
+      "nombres": { "iupac": "etanal", "tradicional": "acetaldehído" },
+      "nombreObjetivo": "etanal",
+      "pasos": [
+        { "pregunta": "Sufijo para el grupo -CHO", "objetivo": "-al", "opciones": ["-al", "-ol", "-ona"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "etanal", "opciones": ["etanal", "etanol", "etanona"] }
+      ],
+      "pista": "2 carbonos con grupo -CHO en el extremo → etanal."
+    },
+    {
+      "id": "f13-03", "tipo": "organico", "formula": "CH3-CH2-CHO",
+      "grupoPrincipal": "Aldehído (3 C)",
+      "nombres": { "iupac": "propanal" },
+      "nombreObjetivo": "propanal",
+      "pasos": [
+        { "pregunta": "¿Lleva «-1-» el propanal?", "objetivo": "No (-CHO siempre es C1)", "opciones": ["No (-CHO siempre es C1)", "Sí: propan-1-al", "Sí: propan-3-al"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "propanal", "opciones": ["propanal", "propan-1-al", "propanona"], "trampa": "propan-1-al" }
+      ],
+      "pista": "«Al-de-hído, al final ha ido»: al estar siempre en C1 no lleva localizador → propanal."
+    },
+    {
+      "id": "f13-04", "tipo": "organico", "formula": "CH3-CH(CH3)-CHO",
+      "grupoPrincipal": "Aldehído ramificado",
+      "nombres": { "iupac": "2-metilpropanal" },
+      "nombreObjetivo": "2-metilpropanal",
+      "pasos": [
+        { "pregunta": "Qué carbono recibe el número 1", "objetivo": "El carbono del -CHO", "opciones": ["El carbono del -CHO", "El extremo CH3 izquierdo", "El del radical metil"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "2-metilpropanal", "opciones": ["2-metilpropanal", "3-metilpropanal", "butanal"] }
+      ],
+      "pista": "El carbono del aldehído es C1 y el metil cae en C2 → 2-metilpropanal."
+    },
+    {
+      "id": "f13-05", "tipo": "organico", "formula": "OHC-CH2-CHO",
+      "grupoPrincipal": "Dialdehído (3 C)",
+      "nombres": { "iupac": "propanodial" },
+      "nombreObjetivo": "propanodial",
+      "pasos": [
+        { "pregunta": "Sufijo con 2 grupos -CHO en los extremos", "objetivo": "-dial (con «o» en propano-)", "opciones": ["-dial (con «o» en propano-)", "-diona", "-1,3-dial"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "propanodial", "opciones": ["propanodial", "propandial", "propan-1,3-diona"] }
+      ],
+      "pista": "3 carbonos con aldehído en ambos extremos → propanodial."
+    },
+    {
+      "id": "f13-06", "tipo": "organico", "formula": "CH2=CH-CHO",
+      "grupoPrincipal": "Aldehído insaturado",
+      "nombres": { "iupac": "propenal", "tradicional": "acroleína" },
+      "nombreObjetivo": "propenal",
+      "pasos": [
+        { "pregunta": "Prioridad entre -CHO y C=C", "objetivo": "Aldehído (-CHO es C1, = en C2)", "opciones": ["Aldehído (-CHO es C1, = en C2)", "Doble enlace en C1", "Es una cetona"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "propenal", "opciones": ["propenal", "prop-1-en-3-al", "propanal"] }
+      ],
+      "pista": "En 3 C con -CHO (C1), el doble enlace solo puede estar en C2-C3 → propenal (o prop-2-enal)."
+    },
+    {
+      "id": "f13-07", "tipo": "organico", "formula": "C6H5-CHO",
+      "grupoPrincipal": "Aldehído aromático",
+      "nombres": { "iupac": "benzaldehído", "aceptado": "bencenocarbaldehído" },
+      "nombreObjetivo": "benzaldehído",
+      "pasos": [
+        { "pregunta": "Grupo -CHO unido al anillo de benceno", "objetivo": "benzaldehído", "opciones": ["benzaldehído", "fenol", "ácido benzoico"] },
+        { "pregunta": "Nombre IUPAC retenido", "objetivo": "benzaldehído", "opciones": ["benzaldehído", "bencenal", "fenilcetona"] }
+      ],
+      "pista": "Aldehído aromático con olor a almendras amargas → benzaldehído."
+    },
+    {
+      "id": "f13-08", "tipo": "organico", "formula": "CH3-CO-CH3",
+      "grupoPrincipal": "Cetona (3 C)",
+      "nombres": { "iupac": "propanona", "aceptado": "acetona / propan-2-ona" },
+      "nombreObjetivo": "propanona",
+      "pasos": [
+        { "pregunta": "Carbonilo C=O entre dos carbonos", "objetivo": "Cetona → -ona", "opciones": ["Cetona → -ona", "Aldehído → -al", "Éter → -oxi-"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "propanona", "opciones": ["propanona", "propanal", "dimetil éter"] }
+      ],
+      "pista": "La cetona más sencilla (3 C, solo puede ir en el centro) → propanona (acetona)."
+    },
+    {
+      "id": "f13-09", "tipo": "organico", "formula": "CH3-CO-CH2-CH3",
+      "grupoPrincipal": "Cetona (4 C)",
+      "nombres": { "iupac": "butanona", "aceptado": "butan-2-ona / etil metil cetona" },
+      "nombreObjetivo": "butanona",
+      "pasos": [
+        { "pregunta": "¿Puede ir -CO- en otra posición no equivalente?", "objetivo": "No (C2 y C3 son equivalentes)", "opciones": ["No (C2 y C3 son equivalentes)", "Sí: en C1", "Sí: en C4"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "butanona", "opciones": ["butanona", "butanal", "butan-1-ona"] }
+      ],
+      "pista": "En 4 C la cetona solo puede ocupar C2 (= C3 desde el otro lado) → butanona (también butan-2-ona)."
+    },
+    {
+      "id": "f13-10", "tipo": "organico", "formula": "CH3-CO-CH2-CH2-CH3",
+      "grupoPrincipal": "Cetona (5 C)",
+      "nombres": { "iupac": "pentan-2-ona" },
+      "nombreObjetivo": "pentan-2-ona",
+      "pasos": [
+        { "pregunta": "Localizador IUPAC 2005 frente a pentan-3-ona", "objetivo": "pentan-2-ona (C2 < C4)", "opciones": ["pentan-2-ona (C2 < C4)", "2-pentanona", "pentan-4-ona"], "trampa": "2-pentanona" },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "pentan-2-ona", "opciones": ["pentan-2-ona", "2-pentanona", "pentan-3-ona"], "trampa": "2-pentanona" }
+      ],
+      "pista": "De 5 C en adelante hace falta localizador pegado al sufijo: pentan-2-ona."
+    },
+    {
+      "id": "f13-11", "tipo": "organico", "formula": "CH3-CO-CO-CH3",
+      "grupoPrincipal": "Dicetona (4 C)",
+      "nombres": { "iupac": "butano-2,3-diona" },
+      "nombreObjetivo": "butano-2,3-diona",
+      "pasos": [
+        { "pregunta": "Sufijo para 2 grupos cetona en C2 y C3", "objetivo": "-2,3-diona", "opciones": ["-2,3-diona", "-2,3-dial", "-2,3-ona"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "butano-2,3-diona", "opciones": ["butano-2,3-diona", "butan-2,3-diona", "2,3-butanodiona"] }
+      ],
+      "pista": "Conserva la «o» antes de «diona» → butano-2,3-diona."
+    },
+    {
+      "id": "f13-12", "tipo": "organico", "formula": "CH3-CO-CH=CH2",
+      "grupoPrincipal": "Cetona insaturada",
+      "nombres": { "iupac": "but-3-en-2-ona" },
+      "nombreObjetivo": "but-3-en-2-ona",
+      "pasos": [
+        { "pregunta": "¿Quién manda en la numeración: -CO- o C=C?", "objetivo": "La cetona (C2 desde izquierda)", "opciones": ["La cetona (C2 desde izquierda)", "El doble enlace (C1 desde derecha)", "Da igual"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "but-3-en-2-ona", "opciones": ["but-3-en-2-ona", "but-1-en-3-ona", "3-oxobut-1-eno"], "trampa": "but-1-en-3-ona" }
+      ],
+      "pista": "Cetona > doble enlace: numeramos para que -CO- sea 2 y = cae en 3 → but-3-en-2-ona."
+    }
+  ]
+}

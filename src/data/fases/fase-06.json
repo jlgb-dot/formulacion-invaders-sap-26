@@ -1,0 +1,129 @@
+{
+  "id": 6,
+  "bloque": "inorganica",
+  "titulo": "Oxisales",
+  "subtitulo": "Transición –oso → –ito, –ico → –ato",
+  "mecanica": "ionizacion",
+  "intro": "Al sustituir todos los hidrógenos de un oxoácido por un metal nace una oxisal. Recuerda la regla de oro de Andalucía: «El OSO chiQUITO toca el PITO (-ito), y el ICO del pATO (-ato)». Tantos H quitas al ácido, tantas cargas negativas tiene el oxoanión.",
+  "gruposProtagonistas": [1, 2, 6, 7, 8, 11, 13, 14, 15, 16, 17],
+  "pildoras": [
+    { "titulo": "Regla de oro: OSO → ITO / ICO → ATO", "texto": "«El OSO chiQUITO toca el PITO (-ito), y el ICO del pATO (-ato)». Ácido sulfúrico → sulfato ; ácido nitroso → nitrito." },
+    { "titulo": "Carga del anión", "texto": "Tantos hidrógenos quitas al ácido, tantas cargas negativas tiene el anión: H₂SO₄ (−2 H) → SO₄²⁻ ; H₃PO₄ (−3 H) → PO₄³⁻." },
+    { "titulo": "Cruzar y simplificar", "texto": "Cruza la valencia del metal con la carga del anión: Ca²⁺ + SO₄²⁻ → CaSO₄ ; Fe³⁺ + SO₄²⁻ → Fe₂(SO₄)₃." },
+    { "titulo": "Nomenclatura de adición / composición", "texto": "También verás en PAU: tetraoxidosulfato(2−) de hierro(III) o tris[tetraoxidosulfato] de dihierro." }
+  ],
+  "compuestos": [
+    {
+      "id": "f6-01", "formula": "NaClO", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "Na", "no": 1, "n": 1 }, { "el": "ClO", "no": -1, "n": 1 } ],
+      "nombres": { "tradicional": "hipoclorito de sodio", "composicion": "oxidoclorato de sodio" },
+      "nombreObjetivo": "hipoclorito de sodio",
+      "pista": "Del ácido hipocloroso (HClO) → hipoclorito (ClO⁻). Na⁺ + ClO⁻ → NaClO (lejía)."
+    },
+    {
+      "id": "f6-02", "formula": "KClO3", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "K", "no": 1, "n": 1 }, { "el": "ClO3", "no": -1, "n": 1 } ],
+      "nombres": { "tradicional": "clorato de potasio", "composicion": "trioxidoclorato de potasio" },
+      "nombreObjetivo": "clorato de potasio",
+      "pista": "Ácido clórico (HClO₃) → clorato (ClO₃⁻). K⁺ + ClO₃⁻ → KClO₃."
+    },
+    {
+      "id": "f6-03", "formula": "KClO4", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "K", "no": 1, "n": 1 }, { "el": "ClO4", "no": -1, "n": 1 } ],
+      "nombres": { "tradicional": "perclorato de potasio", "composicion": "tetraoxidoclorato de potasio" },
+      "nombreObjetivo": "perclorato de potasio",
+      "pista": "Ácido perclórico (HClO₄) → perclorato (ClO₄⁻)."
+    },
+    {
+      "id": "f6-04", "formula": "NaNO2", "tipoEnlace": "ionico", "modo": "casas",
+      "atomos": [ { "el": "Na", "no": 1, "n": 1 }, { "el": "NO2", "no": -1, "n": 1 } ],
+      "nombres": { "tradicional": "nitrito de sodio", "composicion": "dioxidonitrato de sodio" },
+      "nombreObjetivo": "nitrito de sodio",
+      "pista": "Del ácido nitroso (HNO₂): oso → ito → nitrito (NO₂⁻)."
+    },
+    {
+      "id": "f6-05", "formula": "AgNO3", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "Ag", "no": 1, "n": 1 }, { "el": "NO3", "no": -1, "n": 1 } ],
+      "nombres": { "tradicional": "nitrato de plata", "composicion": "trioxidonitrato de plata" },
+      "nombreObjetivo": "nitrato de plata",
+      "pista": "Ag⁺ (única valencia) + nitrato (NO₃⁻) → AgNO₃."
+    },
+    {
+      "id": "f6-06", "formula": "Cu(NO3)2", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "Cu", "no": 2, "n": 1 }, { "el": "NO3", "no": -1, "n": 2 } ],
+      "nombres": { "tradicional": "nitrato de cobre(II)", "composicion": "bis(trioxidonitrato) de cobre" },
+      "nombreObjetivo": "nitrato de cobre(II)",
+      "pista": "Cobre(II) = Cu²⁺. Necesita dos nitratos (NO₃⁻) → Cu(NO₃)₂."
+    },
+    {
+      "id": "f6-07", "formula": "Na2SO3", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "Na", "no": 1, "n": 2 }, { "el": "SO3", "no": -2, "n": 1 } ],
+      "nombres": { "tradicional": "sulfito de sodio", "composicion": "trioxidosulfato de disodio" },
+      "nombreObjetivo": "sulfito de sodio",
+      "pista": "Del H₂SO₃ (sulfuroso) → sulfito (SO₃²⁻). Necesita dos Na⁺."
+    },
+    {
+      "id": "f6-08", "formula": "CaSO4", "tipoEnlace": "ionico", "modo": "casas",
+      "atomos": [ { "el": "Ca", "no": 2, "n": 1 }, { "el": "SO4", "no": -2, "n": 1 } ],
+      "nombres": { "tradicional": "sulfato de calcio", "composicion": "tetraoxidosulfato de calcio" },
+      "nombreObjetivo": "sulfato de calcio",
+      "pista": "Ca²⁺ + SO₄²⁻ se simplifican 1:1 → CaSO₄ (yeso)."
+    },
+    {
+      "id": "f6-09", "formula": "Fe2(SO4)3", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "Fe", "no": 3, "n": 2 }, { "el": "SO4", "no": -2, "n": 3 } ],
+      "nombres": { "tradicional": "sulfato de hierro(III)", "composicion": "tris(tetraoxidosulfato) de dihierro" },
+      "nombreObjetivo": "sulfato de hierro(III)",
+      "pista": "Fe³⁺ y SO₄²⁻ se cruzan en diagonal → Fe₂(SO₄)₃."
+    },
+    {
+      "id": "f6-10", "formula": "CaCO3", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "Ca", "no": 2, "n": 1 }, { "el": "CO3", "no": -2, "n": 1 } ],
+      "nombres": { "tradicional": "carbonato de calcio", "composicion": "trioxidocarbonato de calcio" },
+      "nombreObjetivo": "carbonato de calcio",
+      "pista": "Ca²⁺ + CO₃²⁻ → CaCO₃ (caliza / mármol)."
+    },
+    {
+      "id": "f6-11", "formula": "Na2CO3", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "Na", "no": 1, "n": 2 }, { "el": "CO3", "no": -2, "n": 1 } ],
+      "nombres": { "tradicional": "carbonato de sodio", "composicion": "trioxidocarbonato de disodio" },
+      "nombreObjetivo": "carbonato de sodio",
+      "pista": "Dos Na⁺ equilibran la carga 2− del carbonato (CO₃²⁻)."
+    },
+    {
+      "id": "f6-12", "formula": "KMnO4", "tipoEnlace": "ionico", "modo": "casas",
+      "atomos": [ { "el": "K", "no": 1, "n": 1 }, { "el": "MnO4", "no": -1, "n": 1 } ],
+      "nombres": { "tradicional": "permanganato de potasio", "composicion": "tetraoxidomanganato de potasio" },
+      "nombreObjetivo": "permanganato de potasio",
+      "pista": "Del HMnO₄ (Mn con +7) → permanganato (MnO₄⁻). Con K⁺ → KMnO₄."
+    },
+    {
+      "id": "f6-13", "formula": "K2CrO4", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "K", "no": 1, "n": 2 }, { "el": "CrO4", "no": -2, "n": 1 } ],
+      "nombres": { "tradicional": "cromato de potasio", "composicion": "tetraoxidocromato de dipotasio" },
+      "nombreObjetivo": "cromato de potasio",
+      "pista": "Cromato es CrO₄²⁻ (carga 2−): necesita dos K⁺."
+    },
+    {
+      "id": "f6-14", "formula": "K2Cr2O7", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "K", "no": 1, "n": 2 }, { "el": "Cr2O7", "no": -2, "n": 1 } ],
+      "nombres": { "tradicional": "dicromato de potasio", "composicion": "heptaoxidodicromato de dipotasio" },
+      "nombreObjetivo": "dicromato de potasio",
+      "pista": "Del ácido dicrómico (H₂Cr₂O₇) → dicromato (Cr₂O₇²⁻). Con dos K⁺ → K₂Cr₂O₇."
+    },
+    {
+      "id": "f6-15", "formula": "Ca3(PO4)2", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "Ca", "no": 2, "n": 3 }, { "el": "PO4", "no": -3, "n": 2 } ],
+      "nombres": { "tradicional": "fosfato de calcio", "composicion": "bis(tetraoxidofosfato) de tricalcio" },
+      "nombreObjetivo": "fosfato de calcio",
+      "pista": "Ca²⁺ y PO₄³⁻ (el ácido H₃PO₄ perdió 3 H) → Ca₃(PO₄)₂."
+    },
+    {
+      "id": "f6-16", "formula": "AlPO4", "tipoEnlace": "ionico", "modo": "casas",
+      "atomos": [ { "el": "Al", "no": 3, "n": 1 }, { "el": "PO4", "no": -3, "n": 1 } ],
+      "nombres": { "tradicional": "fosfato de aluminio", "composicion": "tetraoxidofosfato de aluminio" },
+      "nombreObjetivo": "fosfato de aluminio",
+      "pista": "Al³⁺ y PO₄³⁻ tienen la misma carga en valor absoluto → AlPO₄."
+    }
+  ]
+}

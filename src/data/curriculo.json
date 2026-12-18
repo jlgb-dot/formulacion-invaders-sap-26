@@ -1,0 +1,28 @@
+{
+  "version": "1.0.0",
+  "normativa": "IUPAC 2005 (Recomendaciones de Química Inorgánica, ed. española) y criterios de la PAU de Andalucía",
+  "bloques": [
+    { "id": "inorganica", "nombre": "Bloque I · Formulación Inorgánica", "lema": "De la valencia a la sal neutra", "fases": [0, 1, 2, 3, 4, 5, 6, 7] },
+    { "id": "organica",   "nombre": "Bloque II · Formulación Orgánica",  "lema": "De la cadena al grupo principal", "fases": [8, 9, 10, 11, 12, 13, 14, 15] },
+    { "id": "jefe",       "nombre": "Bloque III · Jefe Final",           "lema": "La Prueba PAU", "fases": [16] }
+  ],
+  "fases": [
+    { "id": 0,  "bloque": "inorganica", "etiqueta": "Fase 0",  "titulo": "Fundamentos",                      "subtitulo": "Valencias, tabla periódica y las tres nomenclaturas", "compuestos": 12, "disponible": true,  "archivo": "fases/fase-00.json" },
+    { "id": 1,  "bloque": "inorganica", "etiqueta": "Fase 1",  "titulo": "Hidruros y haluros de hidrógeno",  "subtitulo": "Metálicos, progenitores y disoluciones acuosas (ac)", "compuestos": 12, "disponible": true,  "archivo": "fases/fase-01.json" },
+    { "id": 2,  "bloque": "inorganica", "etiqueta": "Fase 2",  "titulo": "Óxidos y peróxidos",               "subtitulo": "Incluye haluros de oxígeno",                          "compuestos": 12, "disponible": true,  "archivo": "fases/fase-02.json" },
+    { "id": 3,  "bloque": "inorganica", "etiqueta": "Fase 3",  "titulo": "Otras combinaciones binarias",     "subtitulo": "Sales binarias, no metales y amonio",                 "compuestos": 12, "disponible": true,  "archivo": "fases/fase-03.json" },
+    { "id": 4,  "bloque": "inorganica", "etiqueta": "Fase 4",  "titulo": "Hidróxidos",                       "subtitulo": "Estructura M(OH)x",                                   "compuestos": 12, "disponible": true,  "archivo": "fases/fase-04.json" },
+    { "id": 5,  "bloque": "inorganica", "etiqueta": "Fase 5",  "titulo": "Ácidos oxoácidos",                 "subtitulo": "Tradicional, meta/orto y diácidos",                   "compuestos": 12, "disponible": true,  "archivo": "fases/fase-05.json" },
+    { "id": 6,  "bloque": "inorganica", "etiqueta": "Fase 6",  "titulo": "Oxisales",                         "subtitulo": "De –oso a –ito, de –ico a –ato",                      "compuestos": 16, "disponible": true,  "archivo": "fases/fase-06.json" },
+    { "id": 7,  "bloque": "inorganica", "etiqueta": "Fase 7",  "titulo": "Sales ácidas",                     "subtitulo": "Prefijos hidrogeno- y dihidrogeno-",                  "compuestos": 12, "disponible": true,  "archivo": "fases/fase-07.json" },
+    { "id": 8,  "bloque": "organica",   "etiqueta": "Org. 1",  "titulo": "Alcanos",                          "subtitulo": "Cadena principal, localizadores y orden alfabético",  "compuestos": 12, "disponible": true,  "archivo": "fases/fase-08.json" },
+    { "id": 9,  "bloque": "organica",   "etiqueta": "Org. 2",  "titulo": "Alquenos y alquinos",              "subtitulo": "Localizadores modernos: but-2-eno, no 2-buteno",      "compuestos": 17, "disponible": true,  "archivo": "fases/fase-09.json" },
+    { "id": 10, "bloque": "organica",   "etiqueta": "Org. 3",  "titulo": "Alicíclicos y aromáticos",         "subtitulo": "Ciclos, benceno y posiciones orto/meta/para",         "compuestos": 12, "disponible": true,  "archivo": "fases/fase-10.json" },
+    { "id": 11, "bloque": "organica",   "etiqueta": "Org. 4",  "titulo": "Derivados halogenados",            "subtitulo": "Fluoro-, cloro-, bromo-, yodo-",                      "compuestos": 12, "disponible": true,  "archivo": "fases/fase-11.json" },
+    { "id": 12, "bloque": "organica",   "etiqueta": "Org. 5",  "titulo": "Oxigenados I",                     "subtitulo": "Alcoholes, fenol y éteres",                           "compuestos": 12, "disponible": true,  "archivo": "fases/fase-12.json" },
+    { "id": 13, "bloque": "organica",   "etiqueta": "Org. 6",  "titulo": "Oxigenados II",                    "subtitulo": "Aldehídos y cetonas",                                 "compuestos": 12, "disponible": true,  "archivo": "fases/fase-13.json" },
+    { "id": 14, "bloque": "organica",   "etiqueta": "Org. 7",  "titulo": "Oxigenados III",                   "subtitulo": "Ácidos carboxílicos y ésteres",                       "compuestos": 12, "disponible": true,  "archivo": "fases/fase-14.json" },
+    { "id": 15, "bloque": "organica",   "etiqueta": "Org. 8",  "titulo": "Nitrogenados y polifuncionales",   "subtitulo": "Prioridad de grupos funcionales",                     "compuestos": 12, "disponible": true,  "archivo": "fases/fase-15.json" },
+    { "id": 16, "bloque": "jefe",       "etiqueta": "BOSS",    "titulo": "La Prueba PAU (Andalucía)",        "subtitulo": "Oleadas mixtas de Inorgánica y Orgánica bajo presión", "compuestos": 10, "disponible": true,  "archivo": "fases/fase-16.json" }
+  ]
+}

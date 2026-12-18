@@ -1,0 +1,107 @@
+{
+  "id": 2,
+  "bloque": "inorganica",
+  "titulo": "Óxidos y peróxidos",
+  "subtitulo": "Óxidos metálicos y no metálicos, peróxidos y haluros de oxígeno",
+  "mecanica": "ionizacion",
+  "intro": "El oxígeno actúa casi siempre con −2, formando óxidos. ¡Cuidado con dos excepciones clave de la PAU! Los peróxidos llevan el grupo (O₂)²⁻ (¡nunca simplifiques el 2!) y los haluros de oxígeno (OF₂, OCl₂) llevan el halógeno a la derecha con −1 y −uro, salvo que el O vaya delante.",
+  "gruposProtagonistas": [1, 2, 8, 13, 15, 16, 17],
+  "pildoras": [
+    { "titulo": "Óxidos (O²⁻)", "texto": "Cruza la valencia del elemento con el 2 del oxígeno y simplifica si ambos son pares (Fe³⁺ + O²⁻ → Fe₂O₃ ; Fe²⁺ + O²⁻ → FeO)." },
+    { "titulo": "Peróxidos (O₂)²⁻", "texto": "Cada oxígeno actúa con −1, pero van en pareja (O₂)²⁻. ¡NUNCA simplifiques el 2 del O₂! Ej.: Na₂O₂, H₂O₂, CaO₂." },
+    { "titulo": "Detectar un peróxido", "texto": "Si al cruzar valencias sobra un oxígeno respecto al óxido normal (CaO vs CaO₂ ; Na₂O vs Na₂O₂), es un peróxido." },
+    { "titulo": "Haluros de oxígeno (IUPAC 2005)", "texto": "Por electronegatividad (F > O > Cl), los compuestos OF₂ y OCl₂ se formulan con el O delante y se nombran «difluoruro / dicloruro de oxígeno» (no óxidos)." },
+    { "titulo": "Cañón de Enlace [3]", "texto": "Ya tienes el Cañón de Enlace [3]: acopla al instante grupos poliatómicos como (O₂)²⁻." }
+  ],
+  "compuestos": [
+    {
+      "id": "f2-01", "formula": "Na2O", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "Na", "no": 1, "n": 2 }, { "el": "O", "no": -2, "n": 1 } ],
+      "nombres": { "composicion": "óxido de disodio", "stock": "óxido de sodio", "tradicional": "óxido sódico" },
+      "tradicionalEnDesuso": true,
+      "pista": "Na⁺ (grupo 1) y O²⁻: cruza las cargas → Na₂O."
+    },
+    {
+      "id": "f2-02", "formula": "CaO", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "Ca", "no": 2, "n": 1 }, { "el": "O", "no": -2, "n": 1 } ],
+      "nombres": { "composicion": "óxido de calcio", "stock": "óxido de calcio", "tradicional": "óxido cálcico" },
+      "alternativas": ["monóxido de calcio"],
+      "tradicionalEnDesuso": true,
+      "pista": "Ca²⁺ y O²⁻ → Ca₂O₂, que al simplificar queda CaO (óxido, no peróxido)."
+    },
+    {
+      "id": "f2-03", "formula": "Al2O3", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "Al", "no": 3, "n": 2 }, { "el": "O", "no": -2, "n": 3 } ],
+      "nombres": { "composicion": "trióxido de dialuminio", "stock": "óxido de aluminio", "tradicional": "óxido alumínico" },
+      "tradicionalEnDesuso": true,
+      "pista": "Al³⁺ y O²⁻ → Al₂O₃. El aluminio siempre tiene valencia +3."
+    },
+    {
+      "id": "f2-04", "formula": "FeO", "tipoEnlace": "ionico", "modo": "casas",
+      "atomos": [ { "el": "Fe", "no": 2, "n": 1 }, { "el": "O", "no": -2, "n": 1 } ],
+      "nombres": { "composicion": "monóxido de hierro", "stock": "óxido de hierro(II)", "tradicional": "óxido ferroso" },
+      "tradicionalEnDesuso": true,
+      "pista": "Fe²⁺ y O²⁻ se simplifican a FeO. El hierro actúa con +2."
+    },
+    {
+      "id": "f2-05", "formula": "Fe2O3", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "Fe", "no": 3, "n": 2 }, { "el": "O", "no": -2, "n": 3 } ],
+      "nombres": { "composicion": "trióxido de dihierro", "stock": "óxido de hierro(III)", "tradicional": "óxido férrico" },
+      "tradicionalEnDesuso": true,
+      "pista": "Hierro(III) = Fe³⁺. Con O²⁻ forma Fe₂O₃."
+    },
+    {
+      "id": "f2-06", "formula": "SO3", "tipoEnlace": "covalente",
+      "atomos": [ { "el": "S", "no": 6, "n": 1 }, { "el": "O", "no": -2, "n": 3 } ],
+      "nombres": { "composicion": "trióxido de azufre", "stock": "óxido de azufre(VI)" },
+      "nombreObjetivo": "trióxido de azufre",
+      "pista": "En óxidos no metálicos se prefiere la nomenclatura de composición: trióxido de azufre (S con +6)."
+    },
+    {
+      "id": "f2-07", "formula": "N2O5", "tipoEnlace": "covalente",
+      "atomos": [ { "el": "N", "no": 5, "n": 2 }, { "el": "O", "no": -2, "n": 5 } ],
+      "nombres": { "composicion": "pentaóxido de dinitrógeno", "stock": "óxido de nitrógeno(V)" },
+      "nombreObjetivo": "pentaóxido de dinitrógeno",
+      "pista": "Dos N(+5) y cinco O(−2): pentaóxido de dinitrógeno."
+    },
+    {
+      "id": "f2-08", "formula": "H2O2", "tipoEnlace": "covalente", "modo": "casas",
+      "atomos": [ { "el": "H", "no": 1, "n": 2 }, { "el": "O2", "no": -2, "n": 1 } ],
+      "nombres": { "composicion": "dióxido de dihidrógeno", "stock": "peróxido de hidrógeno", "aceptado": "agua oxigenada" },
+      "nombreObjetivo": "peróxido de hidrógeno",
+      "pista": "Agua oxigenada: dos H(+1) y el grupo peróxido (O₂)²⁻. ¡No simplifiques el 2!"
+    },
+    {
+      "id": "f2-09", "formula": "Na2O2", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "Na", "no": 1, "n": 2 }, { "el": "O2", "no": -2, "n": 1 } ],
+      "nombres": { "composicion": "dióxido de disodio", "stock": "peróxido de sodio", "tradicional": "peróxido sódico" },
+      "nombreObjetivo": "peróxido de sodio",
+      "tradicionalEnDesuso": true,
+      "pista": "Dos Na⁺ con el grupo peróxido (O₂)²⁻ → Na₂O₂ (sin simplificar)."
+    },
+    {
+      "id": "f2-10", "formula": "CaO2", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "Ca", "no": 2, "n": 1 }, { "el": "O2", "no": -2, "n": 1 } ],
+      "nombres": { "composicion": "dióxido de calcio", "stock": "peróxido de calcio", "tradicional": "peróxido cálcico" },
+      "nombreObjetivo": "peróxido de calcio",
+      "tradicionalEnDesuso": true,
+      "pista": "Ca²⁺ y (O₂)²⁻ están en proporción 1:1 → CaO₂. ¡Parece óxido pero lleva un O extra!"
+    },
+    {
+      "id": "f2-11", "formula": "OF2", "tipoEnlace": "covalente",
+      "atomos": [ { "el": "O", "no": 2, "n": 1 }, { "el": "F", "no": -1, "n": 2 } ],
+      "nombres": { "composicion": "difluoruro de oxígeno" },
+      "nombreObjetivo": "difluoruro de oxígeno",
+      "nota": "El flúor es más electronegativo que el oxígeno: O actúa con +2 y no es un óxido.",
+      "pista": "¡Excepción PAU! En OF₂ el flúor manda con −1 y el oxígeno actúa con +2."
+    },
+    {
+      "id": "f2-12", "formula": "OCl2", "tipoEnlace": "covalente", "modo": "casas",
+      "atomos": [ { "el": "O", "no": -2, "n": 1 }, { "el": "Cl", "no": 1, "n": 2 } ],
+      "nombres": { "composicion": "dicloruro de oxígeno" },
+      "nombreObjetivo": "dicloruro de oxígeno",
+      "nota": "IUPAC 2005 coloca el oxígeno delante de los halógenos: dicloruro de oxígeno (O = −2, Cl = +1).",
+      "pista": "Según la secuencia de electronegatividad IUPAC 2005: O(−2) + 2 Cl(+1) → dicloruro de oxígeno."
+    }
+  ]
+}

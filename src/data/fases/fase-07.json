@@ -1,0 +1,102 @@
+{
+  "id": 7,
+  "bloque": "inorganica",
+  "titulo": "Sales ácidas",
+  "subtitulo": "Prefijos hidrogeno- y dihidrogeno-",
+  "mecanica": "ionizacion",
+  "intro": "Las sales ácidas nacen cuando NO quitamos todos los hidrógenos al ácido original. Cuenta cuántos H sobreviven en el anión: 1 H = hidrogeno-, 2 H = dihidrogeno-. La carga del anión sigue siendo igual al número de H que SÍ se han ido.",
+  "gruposProtagonistas": [1, 2, 8, 14, 15, 16],
+  "pildoras": [
+    { "titulo": "Cuenta los H supervivientes", "texto": "1 H delante del anión = hidrogeno- (HCO₃⁻ = hidrogenocarbonato). 2 H = dihidrogeno- (H₂PO₄⁻ = dihidrogenofosfato)." },
+    { "titulo": "Carga del anión ácido", "texto": "Cada H que se queda en el anión resta 1 carga negativa respecto al anión neutro: PO₄³⁻ → HPO₄²⁻ → H₂PO₄⁻." },
+    { "titulo": "Sin «bi-» en PAU", "texto": "«Bicarbonato de sodio» es nombre vulgar: en la PAU debes escribir «hidrogenocarbonato de sodio»." },
+    { "titulo": "También en sales binarias", "texto": "El H₂S puede perder solo un H y dar HS⁻ (hidrogenosulfuro), ej. NaHS = hidrogenosulfuro de sodio." }
+  ],
+  "compuestos": [
+    {
+      "id": "f7-01", "formula": "NaHCO3", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "Na", "no": 1, "n": 1 }, { "el": "HCO3", "no": -1, "n": 1 } ],
+      "nombres": { "tradicional": "hidrogenocarbonato de sodio", "composicion": "hidrogeno(trioxidocarbonato) de sodio", "aceptado": "bicarbonato sódico (vulgar)" },
+      "nombreObjetivo": "hidrogenocarbonato de sodio",
+      "nota": "En la PAU usa «hidrogenocarbonato de sodio» (evita «bicarbonato»).",
+      "pista": "El H₂CO₃ perdió 1 H → HCO₃⁻ (hidrogenocarbonato). Con Na⁺ → NaHCO₃."
+    },
+    {
+      "id": "f7-02", "formula": "KHCO3", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "K", "no": 1, "n": 1 }, { "el": "HCO3", "no": -1, "n": 1 } ],
+      "nombres": { "tradicional": "hidrogenocarbonato de potasio", "composicion": "hidrogeno(trioxidocarbonato) de potasio" },
+      "nombreObjetivo": "hidrogenocarbonato de potasio",
+      "pista": "K⁺ + HCO₃⁻ → KHCO₃."
+    },
+    {
+      "id": "f7-03", "formula": "Ca(HCO3)2", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "Ca", "no": 2, "n": 1 }, { "el": "HCO3", "no": -1, "n": 2 } ],
+      "nombres": { "tradicional": "hidrogenocarbonato de calcio", "composicion": "bis[hidrogeno(trioxidocarbonato)] de calcio" },
+      "nombreObjetivo": "hidrogenocarbonato de calcio",
+      "pista": "Ca²⁺ necesita dos aniones hidrogenocarbonato (HCO₃⁻) → Ca(HCO₃)₂."
+    },
+    {
+      "id": "f7-04", "formula": "NaHSO4", "tipoEnlace": "ionico", "modo": "casas",
+      "atomos": [ { "el": "Na", "no": 1, "n": 1 }, { "el": "HSO4", "no": -1, "n": 1 } ],
+      "nombres": { "tradicional": "hidrogenosulfato de sodio", "composicion": "hidrogeno(tetraoxidosulfato) de sodio" },
+      "nombreObjetivo": "hidrogenosulfato de sodio",
+      "pista": "H₂SO₄ menos 1 H = HSO₄⁻ (hidrogenosulfato)."
+    },
+    {
+      "id": "f7-05", "formula": "KHSO3", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "K", "no": 1, "n": 1 }, { "el": "HSO3", "no": -1, "n": 1 } ],
+      "nombres": { "tradicional": "hidrogenosulfito de potasio", "composicion": "hidrogeno(trioxidosulfato) de potasio" },
+      "nombreObjetivo": "hidrogenosulfito de potasio",
+      "pista": "Del ácido sulfuroso (H₂SO₃) conservando 1 H → hidrogenosulfito (HSO₃⁻)."
+    },
+    {
+      "id": "f7-06", "formula": "Ca(HSO4)2", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "Ca", "no": 2, "n": 1 }, { "el": "HSO4", "no": -1, "n": 2 } ],
+      "nombres": { "tradicional": "hidrogenosulfato de calcio", "composicion": "bis[hidrogeno(tetraoxidosulfato)] de calcio" },
+      "nombreObjetivo": "hidrogenosulfato de calcio",
+      "pista": "Ca²⁺ con dos HSO₄⁻ → Ca(HSO₄)₂."
+    },
+    {
+      "id": "f7-07", "formula": "Na2HPO4", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "Na", "no": 1, "n": 2 }, { "el": "HPO4", "no": -2, "n": 1 } ],
+      "nombres": { "tradicional": "hidrogenofosfato de sodio", "composicion": "hidrogeno(tetraoxidofosfato) de disodio" },
+      "nombreObjetivo": "hidrogenofosfato de sodio",
+      "pista": "El H₃PO₄ perdió 2 H → HPO₄²⁻ (carga 2−). Necesita dos Na⁺."
+    },
+    {
+      "id": "f7-08", "formula": "KH2PO4", "tipoEnlace": "ionico", "modo": "casas",
+      "atomos": [ { "el": "K", "no": 1, "n": 1 }, { "el": "H2PO4", "no": -1, "n": 1 } ],
+      "nombres": { "tradicional": "dihidrogenofosfato de potasio", "composicion": "dihidrogeno(tetraoxidofosfato) de potasio" },
+      "nombreObjetivo": "dihidrogenofosfato de potasio",
+      "pista": "Conserva 2 H del H₃PO₄ → dihidrogenofosfato (H₂PO₄⁻)."
+    },
+    {
+      "id": "f7-09", "formula": "Ca(H2PO4)2", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "Ca", "no": 2, "n": 1 }, { "el": "H2PO4", "no": -1, "n": 2 } ],
+      "nombres": { "tradicional": "dihidrogenofosfato de calcio", "composicion": "bis[dihidrogeno(tetraoxidofosfato)] de calcio" },
+      "nombreObjetivo": "dihidrogenofosfato de calcio",
+      "pista": "Ca²⁺ y dos aniones dihidrogenofosfato (H₂PO₄⁻)."
+    },
+    {
+      "id": "f7-10", "formula": "NaHS", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "Na", "no": 1, "n": 1 }, { "el": "HS", "no": -1, "n": 1 } ],
+      "nombres": { "tradicional": "hidrogenosulfuro de sodio", "composicion": "hidrogenosulfuro de sodio" },
+      "nombreObjetivo": "hidrogenosulfuro de sodio",
+      "pista": "H₂S menos 1 H = HS⁻ (hidrogenosulfuro)."
+    },
+    {
+      "id": "f7-11", "formula": "Fe(HCO3)2", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "Fe", "no": 2, "n": 1 }, { "el": "HCO3", "no": -1, "n": 2 } ],
+      "nombres": { "tradicional": "hidrogenocarbonato de hierro(II)", "composicion": "bis[hidrogeno(trioxidocarbonato)] de hierro" },
+      "nombreObjetivo": "hidrogenocarbonato de hierro(II)",
+      "pista": "Hierro(II) = Fe²⁺ + dos aniones HCO₃⁻."
+    },
+    {
+      "id": "f7-12", "formula": "NH4HCO3", "tipoEnlace": "ionico", "modo": "casas",
+      "atomos": [ { "el": "NH4", "no": 1, "n": 1 }, { "el": "HCO3", "no": -1, "n": 1 } ],
+      "nombres": { "tradicional": "hidrogenocarbonato de amonio", "composicion": "hidrogeno(trioxidocarbonato) de amonio" },
+      "nombreObjetivo": "hidrogenocarbonato de amonio",
+      "pista": "Catión amonio (NH₄⁺) + hidrogenocarbonato (HCO₃⁻) → NH₄HCO₃."
+    }
+  ]
+}

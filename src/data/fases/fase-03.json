@@ -1,0 +1,100 @@
+{
+  "id": 3,
+  "bloque": "inorganica",
+  "titulo": "Otras combinaciones binarias",
+  "subtitulo": "Sales binarias, combinaciones entre no metales y sales de amonio",
+  "mecanica": "ionizacion",
+  "intro": "Cuando se unen un metal y un no metal (o dos no metales entre sí), el elemento situado a la DERECHA siempre acaba en -URO y actúa con su valencia negativa. Además, conocerás al ion amonio (NH₄⁺), que se comporta exactamente como un metal alcalino (+1).",
+  "gruposProtagonistas": [1, 2, 8, 11, 14, 15, 16, 17],
+  "pildoras": [
+    { "titulo": "El de la derecha manda en -URO", "texto": "En toda combinación binaria sin O ni H, el elemento de la derecha acaba en -uro y usa su valencia negativa (8 − grupo)." },
+    { "titulo": "No metal + no metal", "texto": "Se usa la nomenclatura de composición (prefijos): PCl₃ = tricloruro de fósforo, SF₆ = hexafluoruro de azufre." },
+    { "titulo": "El ion amonio (NH₄⁺)", "texto": "Trata al bloque (NH₄)⁺ como si fuera Na⁺ o K⁺ (valencia +1): NH₄Cl = cloruro de amonio ; (NH₄)₂S = sulfuro de amonio." },
+    { "titulo": "Stock solo si hay duda", "texto": "Ag⁺, Zn²⁺, Ca²⁺ y K⁺ tienen una sola valencia: NO llevan paréntesis. Fe, Cu, Pb sí lo llevan (ej. sulfuro de hierro(III))." }
+  ],
+  "compuestos": [
+    {
+      "id": "f3-01", "formula": "KBr", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "K", "no": 1, "n": 1 }, { "el": "Br", "no": -1, "n": 1 } ],
+      "nombres": { "composicion": "bromuro de potasio", "stock": "bromuro de potasio", "tradicional": "bromuro potásico" },
+      "tradicionalEnDesuso": true,
+      "pista": "K⁺ (grupo 1) + Br⁻ (grupo 17) → KBr."
+    },
+    {
+      "id": "f3-02", "formula": "CaS", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "Ca", "no": 2, "n": 1 }, { "el": "S", "no": -2, "n": 1 } ],
+      "nombres": { "composicion": "sulfuro de calcio", "stock": "sulfuro de calcio", "tradicional": "sulfuro cálcico" },
+      "tradicionalEnDesuso": true,
+      "pista": "Ca²⁺ y S²⁻ se simplifican a CaS."
+    },
+    {
+      "id": "f3-03", "formula": "AgI", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "Ag", "no": 1, "n": 1 }, { "el": "I", "no": -1, "n": 1 } ],
+      "nombres": { "composicion": "yoduro de plata", "stock": "yoduro de plata", "tradicional": "yoduro argéntico" },
+      "tradicionalEnDesuso": true,
+      "pista": "La plata siempre actúa con +1: no pongas (I) en Stock."
+    },
+    {
+      "id": "f3-04", "formula": "Fe2S3", "tipoEnlace": "ionico", "modo": "casas",
+      "atomos": [ { "el": "Fe", "no": 3, "n": 2 }, { "el": "S", "no": -2, "n": 3 } ],
+      "nombres": { "composicion": "trisulfuro de dihierro", "stock": "sulfuro de hierro(III)", "tradicional": "sulfuro férrico" },
+      "tradicionalEnDesuso": true,
+      "pista": "Fe³⁺ y S²⁻ se cruzan en diagonal → Fe₂S₃."
+    },
+    {
+      "id": "f3-05", "formula": "CuCl", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "Cu", "no": 1, "n": 1 }, { "el": "Cl", "no": -1, "n": 1 } ],
+      "nombres": { "composicion": "monocloruro de cobre", "stock": "cloruro de cobre(I)", "tradicional": "cloruro cuproso" },
+      "tradicionalEnDesuso": true,
+      "pista": "El cobre puede ser +1 o +2; aquí actúa con +1 → cloruro de cobre(I)."
+    },
+    {
+      "id": "f3-06", "formula": "PbI2", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "Pb", "no": 2, "n": 1 }, { "el": "I", "no": -1, "n": 2 } ],
+      "nombres": { "composicion": "diyoduro de plomo", "stock": "yoduro de plomo(II)", "tradicional": "yoduro plumboso" },
+      "tradicionalEnDesuso": true,
+      "pista": "Pb²⁺ necesita dos I⁻ → yoduro de plomo(II)."
+    },
+    {
+      "id": "f3-07", "formula": "CS2", "tipoEnlace": "covalente",
+      "atomos": [ { "el": "C", "no": 4, "n": 1 }, { "el": "S", "no": -2, "n": 2 } ],
+      "nombres": { "composicion": "disulfuro de carbono", "stock": "sulfuro de carbono(IV)" },
+      "nombreObjetivo": "disulfuro de carbono",
+      "pista": "Dos no metales: el azufre (a la derecha) actúa con −2 y el carbono con +4."
+    },
+    {
+      "id": "f3-08", "formula": "PCl3", "tipoEnlace": "covalente", "modo": "casas",
+      "atomos": [ { "el": "P", "no": 3, "n": 1 }, { "el": "Cl", "no": -1, "n": 3 } ],
+      "nombres": { "composicion": "tricloruro de fósforo", "stock": "cloruro de fósforo(III)" },
+      "nombreObjetivo": "tricloruro de fósforo",
+      "pista": "El cloro es más electronegativo (−1) y el fósforo actúa con +3."
+    },
+    {
+      "id": "f3-09", "formula": "SF6", "tipoEnlace": "covalente",
+      "atomos": [ { "el": "S", "no": 6, "n": 1 }, { "el": "F", "no": -1, "n": 6 } ],
+      "nombres": { "composicion": "hexafluoruro de azufre", "stock": "fluoruro de azufre(VI)" },
+      "nombreObjetivo": "hexafluoruro de azufre",
+      "pista": "El azufre usa su máxima valencia (+6) frente a seis flúor (−1)."
+    },
+    {
+      "id": "f3-10", "formula": "CCl4", "tipoEnlace": "covalente",
+      "atomos": [ { "el": "C", "no": 4, "n": 1 }, { "el": "Cl", "no": -1, "n": 4 } ],
+      "nombres": { "composicion": "tetracloruro de carbono", "stock": "cloruro de carbono(IV)" },
+      "nombreObjetivo": "tetracloruro de carbono",
+      "pista": "C(+4) rodeado de cuatro Cl(−1): tetracloruro de carbono."
+    },
+    {
+      "id": "f3-11", "formula": "NH4Cl", "tipoEnlace": "ionico",
+      "atomos": [ { "el": "NH4", "no": 1, "n": 1 }, { "el": "Cl", "no": -1, "n": 1 } ],
+      "nombres": { "composicion": "cloruro de amonio", "stock": "cloruro de amonio" },
+      "pista": "Usa el Cañón de Enlace [3] en NH₄⁺ (+1) y aporta 1 e⁻ al Cl → Cl⁻."
+    },
+    {
+      "id": "f3-12", "formula": "(NH4)2S", "tipoEnlace": "ionico", "modo": "casas",
+      "atomos": [ { "el": "NH4", "no": 1, "n": 2 }, { "el": "S", "no": -2, "n": 1 } ],
+      "nombres": { "composicion": "sulfuro de diamonio", "stock": "sulfuro de amonio" },
+      "nombreObjetivo": "sulfuro de amonio",
+      "pista": "El sulfuro es S²⁻, así que hacen falta dos cationes amonio (NH₄⁺)."
+    }
+  ]
+}

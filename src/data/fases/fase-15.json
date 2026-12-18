@@ -1,0 +1,148 @@
+{
+  "id": 15,
+  "bloque": "organica",
+  "titulo": "Nitrogenados y polifuncionales",
+  "subtitulo": "Prioridad de grupos funcionales",
+  "mecanica": "organica",
+  "intro": "Último escalón antes de la Prueba PAU: aminas, amidas, nitrilos, nitroderivados y moléculas polifuncionales. Memoriza la escala: «Ácidos Ésteres Amidas Nitrilos, Aldehídos Cetonas Alcoholes Aminas Éteres». Solo el #1 da el sufijo; los demás van como prefijo.",
+  "gruposProtagonistas": [1, 14, 15, 16],
+  "pildoras": [
+    { "titulo": "Frase de Prioridad PAU", "texto": "Ácidos > Ésteres > Amidas > Nitrilos > Aldehídos > Cetonas > Alcoholes > Aminas > Éteres." },
+    { "titulo": "Regla de oro polifuncional", "texto": "Solo el grupo MÁS prioritario da el sufijo y la numeración; el resto pasa a prefijo (hidroxi-, oxo-, amino-)." },
+    { "titulo": "Nitro (-NO₂) siempre prefijo", "texto": "El grupo nitro (-NO₂) nunca da sufijo: siempre va delante con su localizador (ej. 2-nitropropano)." }
+  ],
+  "compuestos": [
+    {
+      "id": "f15-01", "tipo": "organico", "formula": "CH3-NH2",
+      "grupoPrincipal": "Amina primaria",
+      "nombres": { "iupac": "metanamina", "aceptado": "metilamina" },
+      "nombreObjetivo": "metanamina",
+      "pasos": [
+        { "pregunta": "Grupo funcional -NH2", "objetivo": "Amina → sufijo -amina", "opciones": ["Amina → sufijo -amina", "Amida → -amida", "Nitrilo → -nitrilo"] },
+        { "pregunta": "Nombre sistemático IUPAC 2005", "objetivo": "metanamina", "opciones": ["metanamina", "metanamida", "metanonitrilo"] }
+      ],
+      "pista": "1 C unido a -NH₂ → metanamina (también aceptado metilamina)."
+    },
+    {
+      "id": "f15-02", "tipo": "organico", "formula": "CH3-NH-CH3",
+      "grupoPrincipal": "Amina secundaria",
+      "nombres": { "iupac": "N-metilmetanamina", "aceptado": "dimetilamina" },
+      "nombreObjetivo": "N-metilmetanamina",
+      "pasos": [
+        { "pregunta": "¿Cómo se indica un sustituyente unido al N?", "objetivo": "Con localizador «N-»", "opciones": ["Con localizador «N-»", "Con «1-»", "Con «orto-»"] },
+        { "pregunta": "Nombre sistemático IUPAC", "objetivo": "N-metilmetanamina", "opciones": ["N-metilmetanamina", "1-metilmetanamina", "etanamina"] }
+      ],
+      "pista": "El segundo metil cuelga del nitrógeno: N-metilmetanamina (común: dimetilamina)."
+    },
+    {
+      "id": "f15-03", "tipo": "organico", "formula": "C6H5-NH2",
+      "grupoPrincipal": "Amina aromática",
+      "nombres": { "iupac": "anilina", "aceptado": "bencenamina / fenilamina" },
+      "nombreObjetivo": "anilina",
+      "pasos": [
+        { "pregunta": "Benceno unido directamente a -NH2", "objetivo": "anilina (bencenamina)", "opciones": ["anilina (bencenamina)", "fenol", "benzamida"] },
+        { "pregunta": "Nombre retenido clave en PAU", "objetivo": "anilina", "opciones": ["anilina", "tolueno", "nitrobenceno"] }
+      ],
+      "pista": "C₆H₅-NH₂ es la anilina (sistemático: bencenamina)."
+    },
+    {
+      "id": "f15-04", "tipo": "organico", "formula": "CH3-CONH2",
+      "grupoPrincipal": "Amida (2 C)",
+      "nombres": { "iupac": "etanamida", "tradicional": "acetamida" },
+      "nombreObjetivo": "etanamida",
+      "pasos": [
+        { "pregunta": "Distingue -CONH2 de -NH2", "objetivo": "Amida (-CONH2) → -amida", "opciones": ["Amida (-CONH2) → -amida", "Amina → -amina", "Nitrilo → -nitrilo"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "etanamida", "opciones": ["etanamida", "etanamina", "metanamida"], "trampa": "etanamina" }
+      ],
+      "pista": "El grupo -CONH₂ lleva carbonilo C=O y es de 2 C en total → etanamida."
+    },
+    {
+      "id": "f15-05", "tipo": "organico", "formula": "CH3-CH2-CN",
+      "grupoPrincipal": "Nitrilo (3 C)",
+      "nombres": { "iupac": "propanonitrilo", "tradicional": "cianuro de etilo" },
+      "nombreObjetivo": "propanonitrilo",
+      "pasos": [
+        { "pregunta": "¿Cuenta el carbono del grupo -C≡N en la cadena?", "objetivo": "Sí: 3 carbonos → propano-", "opciones": ["Sí: 3 carbonos → propano-", "No: solo 2 carbonos", "Cuenta como 4 C"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "propanonitrilo", "opciones": ["propanonitrilo", "etanonitrilo", "propanamida"], "trampa": "etanonitrilo" }
+      ],
+      "pista": "¡Trampa clásica PAU! El C del grupo -CN sí cuenta: CH₃-CH₂-CN son 3 C → propanonitrilo."
+    },
+    {
+      "id": "f15-06", "tipo": "organico", "formula": "CH3-CH(NO2)-CH3",
+      "grupoPrincipal": "Nitroderivado",
+      "nombres": { "iupac": "2-nitropropano" },
+      "nombreObjetivo": "2-nitropropano",
+      "pasos": [
+        { "pregunta": "¿Cómo se nombra el grupo -NO2?", "objetivo": "Siempre prefijo «nitro-»", "opciones": ["Siempre prefijo «nitro-»", "Sufijo «-nitrilo»", "Sufijo «-amina»"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "2-nitropropano", "opciones": ["2-nitropropano", "propan-2-nitrilo", "1-nitropropano"] }
+      ],
+      "pista": "El grupo nitro (-NO₂) siempre va como prefijo → 2-nitropropano."
+    },
+    {
+      "id": "f15-07", "tipo": "organico", "formula": "CH3-CH(OH)-COOH",
+      "grupoPrincipal": "Polifuncional: Ácido > Alcohol",
+      "nombres": { "iupac": "ácido 2-hidroxipropanoico", "tradicional": "ácido láctico" },
+      "nombreObjetivo": "ácido 2-hidroxipropanoico",
+      "pasos": [
+        { "pregunta": "Prioridad entre -COOH y -OH", "objetivo": "Manda Ácido (-OH pasa a hidroxi-)", "opciones": ["Manda Ácido (-OH pasa a hidroxi-)", "Manda Alcohol (-ol)", "Se usan ambos sufijos"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "ácido 2-hidroxipropanoico", "opciones": ["ácido 2-hidroxipropanoico", "2-carboxipropan-1-ol", "ácido 3-hidroxipropanoico"] }
+      ],
+      "pista": "Ácido gana a Alcohol: -COOH es C1 y el -OH en C2 se nombra «2-hidroxi-» (ácido láctico)."
+    },
+    {
+      "id": "f15-08", "tipo": "organico", "formula": "CH3-CO-CH2-CHO",
+      "grupoPrincipal": "Polifuncional: Aldehído > Cetona",
+      "nombres": { "iupac": "3-oxobutanal" },
+      "nombreObjetivo": "3-oxobutanal",
+      "pasos": [
+        { "pregunta": "Prioridad entre -CHO y -CO-", "objetivo": "Manda Aldehído (-CO- pasa a oxo-)", "opciones": ["Manda Aldehído (-CO- pasa a oxo-)", "Manda Cetona (-ona)", "Ambos llevan sufijo"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "3-oxobutanal", "opciones": ["3-oxobutanal", "4-formilbutan-2-ona", "2-oxobutanal"], "trampa": "2-oxobutanal" }
+      ],
+      "pista": "Aldehído > Cetona: C1 en -CHO, el carbonilo interior en C3 es «3-oxo-» → 3-oxobutanal."
+    },
+    {
+      "id": "f15-09", "tipo": "organico", "formula": "CH3-CO-CH2-CH2-OH",
+      "grupoPrincipal": "Polifuncional: Cetona > Alcohol",
+      "nombres": { "iupac": "4-hidroxibutan-2-ona" },
+      "nombreObjetivo": "4-hidroxibutan-2-ona",
+      "pasos": [
+        { "pregunta": "Prioridad entre -CO- y -OH", "objetivo": "Manda Cetona (-OH pasa a hidroxi-)", "opciones": ["Manda Cetona (-OH pasa a hidroxi-)", "Manda Alcohol (-ol)", "C1 en el -OH"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "4-hidroxibutan-2-ona", "opciones": ["4-hidroxibutan-2-ona", "1-hidroxibutan-3-ona", "3-oxobutan-1-ol"], "trampa": "3-oxobutan-1-ol" }
+      ],
+      "pista": "Cetonas > Alcoholes: numeramos para dar el menor localizador a -CO- (C2), y el -OH queda en C4."
+    },
+    {
+      "id": "f15-10", "tipo": "organico", "formula": "CH2(NH2)-COOH",
+      "grupoPrincipal": "Aminoácido: Ácido > Amina",
+      "nombres": { "iupac": "ácido 2-aminoetanoico", "tradicional": "glicina" },
+      "nombreObjetivo": "ácido 2-aminoetanoico",
+      "pasos": [
+        { "pregunta": "Prioridad entre -COOH y -NH2", "objetivo": "Manda Ácido (-NH2 pasa a amino-)", "opciones": ["Manda Ácido (-NH2 pasa a amino-)", "Manda Amina (-amina)", "Ambos son iguales"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "ácido 2-aminoetanoico", "opciones": ["ácido 2-aminoetanoico", "2-carboxietanamina", "ácido aminoacético"] }
+      ],
+      "pista": "El aminoácido más simple (glicina): C1 en -COOH, grupo -NH₂ en C2 → ácido 2-aminoetanoico."
+    },
+    {
+      "id": "f15-11", "tipo": "organico", "formula": "CH3-CH(OH)-CH2-CN",
+      "grupoPrincipal": "Polifuncional: Nitrilo > Alcohol",
+      "nombres": { "iupac": "3-hidroxibutanonitrilo" },
+      "nombreObjetivo": "3-hidroxibutanonitrilo",
+      "pasos": [
+        { "pregunta": "Prioridad entre -CN y -OH", "objetivo": "Manda Nitrilo (C1 en -CN, 4 C)", "opciones": ["Manda Nitrilo (C1 en -CN, 4 C)", "Manda Alcohol (-ol)", "Solo 3 C en la cadena"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "3-hidroxibutanonitrilo", "opciones": ["3-hidroxibutanonitrilo", "4-cianobutan-2-ol", "2-hidroxibutanonitrilo"] }
+      ],
+      "pista": "Nitrilos > Alcoholes: C1 en -CN, 4 carbonos en total y el -OH en C3 → 3-hidroxibutanonitrilo."
+    },
+    {
+      "id": "f15-12", "tipo": "organico", "formula": "HO-CH2-CH2-CONH2",
+      "grupoPrincipal": "Polifuncional: Amida > Alcohol",
+      "nombres": { "iupac": "3-hidroxipropanamida" },
+      "nombreObjetivo": "3-hidroxipropanamida",
+      "pasos": [
+        { "pregunta": "Prioridad entre -CONH2 y -OH", "objetivo": "Manda Amida (C1 en -CONH2)", "opciones": ["Manda Amida (C1 en -CONH2)", "Manda Alcohol (C1 en -OH)", "Manda Amina"] },
+        { "pregunta": "Nombre IUPAC 2005", "objetivo": "3-hidroxipropanamida", "opciones": ["3-hidroxipropanamida", "1-hidroxipropanamida", "3-amidopropan-1-ol"] }
+      ],
+      "pista": "Ácidos-Ésteres-Amidas están por encima de los Alcoholes: C1 en -CONH₂, -OH en C3 → 3-hidroxipropanamida."
+    }
+  ]
+}
